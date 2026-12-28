@@ -1,0 +1,272 @@
+{
+  "C1.1": [
+    "将 84 支铅笔和 126 块橡皮全部分装成若干份，每份的铅笔数相同，橡皮数也相同。最多可分几份？",
+    "All 84 pencils and 126 erasers are packed into identical kits. Each kit has the same number of pencils and the same number of erasers as every other kit. What is the greatest possible number of kits?",
+    42,
+    1,
+    "84 = 2² × 3 × 7, 126 = 2 × 3² × 7 ⇒ gcd(84,126) = 2 × 3 × 7 = 42",
+    "",
+    "gcd(84,126)"
+  ],
+  "C1.2": [
+    "在 37 名学生中，集合 A 表示会游泳的人，集合 B 表示会划船的人。已知 n(A)=24，n(B)=17，n(A∩B)=9。两项都不会的有几人？",
+    "Of 37 pupils, set A can swim and set B can row. Given n(A)=24, n(B)=17 and n(A∩B)=9, how many pupils can do neither?",
+    5,
+    1,
+    "n(A∪B) = 24 + 17 − 9 = 32 ⇒ n((A∪B)′) = 37 − 32 = 5",
+    "",
+    "37-(24+17-9)"
+  ],
+  "C1.3": [
+    "求 √196 − ∛125 的值。",
+    "Evaluate √196 − ∛125.",
+    9,
+    1,
+    "14² = 196, 5³ = 125 ⇒ √196 − ∛125 = 14 − 5 = 9",
+    "",
+    "sqrt(196)-cbrt(125)"
+  ],
+  "C1.4": [
+    "将 0.425 写成最简分数，分母取正数。该分数的分子是多少？",
+    "Write 0.425 as a fraction in lowest terms with positive denominator. What is its numerator?",
+    17,
+    1,
+    "0.425 = 425/1000 = (425 ÷ 25)/(1000 ÷ 25) = 17/40",
+    "",
+    "425/gcd(425,1000)"
+  ],
+  "C1.5": [
+    "将 0.62、5/8、61% 和 0.605 从小到大排列。第二小的数是多少？",
+    "Order 0.62, 5/8, 61% and 0.605 from least to greatest. Which value is second smallest?",
+    61,
+    100,
+    "0.605 < 0.61 < 0.62 < 0.625 ⇒ 61% = 61/100",
+    "",
+    "min(max(0.62,5/8),max(0.62,61/100),max(0.62,0.605),max(5/8,61/100),max(5/8,0.605),max(61/100,0.605))"
+  ],
+  "C1.6": [
+    "冷库原来的温度为 −4.5°C。先连续 3 小时每小时下降 1.2°C，再升高 2.8°C。最终温度是多少摄氏度？",
+    "A cold room starts at −4.5°C. Its temperature falls by 1.2°C each hour for 3 hours, then rises by 2.8°C. What is the final temperature in °C?",
+    -53,
+    10,
+    "−4.5 − 3 × 1.2 + 2.8 = −8.1 + 2.8 = −5.3",
+    "",
+    "-4.5-3*1.2+2.8"
+  ],
+  "C1.7": [
+    "计算 3⁻⁴ × 3⁶ ÷ 3³。",
+    "Evaluate 3⁻⁴ × 3⁶ ÷ 3³.",
+    1,
+    3,
+    "3^(−4+6−3) = 3⁻¹ = 1/3",
+    "",
+    "3^(-4)*3^6/3^3"
+  ],
+  "C1.8": [
+    "将 0.000072 写成 A × 10ⁿ，其中 n 是整数且 1 ≤ A < 10。求 A。",
+    "Write 0.000072 as A × 10ⁿ where n is an integer and 1 ≤ A < 10. Find A.",
+    36,
+    5,
+    "0.000072 = 7.2 × 10⁻⁵ ⇒ A = 7.2",
+    "",
+    "0.000072*10^5"
+  ],
+  "C1.9": [
+    "先将每个数四舍五入到一位有效数字，再估算 (48.2 × 19.1) ÷ 0.407。",
+    "Estimate (48.2 × 19.1) ÷ 0.407 by first rounding each number to one significant figure.",
+    2500,
+    1,
+    "(48.2 × 19.1) ÷ 0.407 ≈ (50 × 20) ÷ 0.4 = 2500",
+    "",
+    "round(48.2/10)*10*round(19.1/10)*10/(round(0.407*10)/10)"
+  ],
+  "C1.10": [
+    "一瓶液体的质量按最接近的 10 克记录为 860 克。求实际质量的下界，单位为克。",
+    "The mass of a bottle of liquid is recorded as 860 g to the nearest 10 g. Find the lower bound of its mass in grams.",
+    855,
+    1,
+    "860 − 10/2 = 855 g",
+    "",
+    "860-10/2"
+  ],
+  "C1.11": [
+    "把 156 米绳子按 3∶5∶4 分成三段。最长的一段有多少米？",
+    "A 156 m rope is cut into three pieces in the ratio 3 to 5 to 4. How many metres long is the longest piece?",
+    65,
+    1,
+    "156 ÷ (3+5+4) = 13 ⇒ 5 × 13 = 65 m",
+    "",
+    "156*5/(3+5+4)"
+  ],
+  "C1.12": [
+    "校车用 1 小时 36 分钟行驶 68 千米。求全程平均速率，单位为千米每小时。",
+    "A school bus travels 68 km in 1 hour 36 minutes. Find its average speed in km/h for the journey.",
+    85,
+    2,
+    "t = (1 + 36/60) h = 1.6 h ⇒ v = 68/1.6 = 42.5 km/h",
+    "",
+    "68/(1+36/60)"
+  ],
+  "C1.13": [
+    "将 2400 元按年利率 5% 存入银行，每年复利一次，无其他存取或费用。两年共得到多少元利息？",
+    "A deposit of 2400 yuan earns 5% annual interest compounded yearly. There are no fees or further transactions. How much interest in yuan is earned in two years?",
+    246,
+    1,
+    "2400 × (1 + 5/100)² − 2400 = 2646 − 2400 = 246",
+    "",
+    "2400*(1+5/100)^2-2400"
+  ],
+  "C1.14": [
+    "计算器显示一项工作需 6.35 小时，即 6 小时另加多少分钟？",
+    "A calculator displays a job duration of 6.35 hours. This is 6 hours and how many additional minutes?",
+    21,
+    1,
+    "(6.35 − 6) × 60 = 21 min",
+    "",
+    "(6.35-6)*60"
+  ],
+  "C1.15": [
+    "同一时区内，一班夜车于 22 时 48 分开出，次日 01 时 17 分到达。期间没有时钟调整。行程共几分钟？",
+    "An overnight train departs at 22 48 and arrives at 01 17 the next day in the same time zone, with no clock changes. How many minutes does the journey take?",
+    149,
+    1,
+    "(24 × 60 − 22 × 60 − 48) + (60 + 17) = 72 + 77 = 149 min",
+    "",
+    "24*60-(22*60+48)+60+17"
+  ],
+  "C1.16": [
+    "按 1 欧元兑换 1.15 美元的汇率，将 160 欧元兑换成美元，兑换后再扣除 3 美元手续费。实际得到多少美元？",
+    "At a rate of 1.15 US dollars per euro, 160 euros are exchanged and a fee of 3 US dollars is then deducted. How many US dollars are received?",
+    181,
+    1,
+    "160 × 1.15 − 3 = 184 − 3 = 181",
+    "",
+    "160*1.15-3"
+  ],
+  "C2.1": [
+    "当 a = −3，b = 5 时，求 2a² − ab 的值。",
+    "Evaluate 2a² − ab when a = −3 and b = 5.",
+    33,
+    1,
+    "2(−3)² − (−3) × 5 = 18 + 15 = 33",
+    "",
+    "2*(-3)^2-(-3)*5"
+  ],
+  "C2.2": [
+    "展开 (3x − 2)(2x + 5) 并合并同类项。所得多项式中 x 的一次项系数是多少？",
+    "Expand and simplify (3x − 2)(2x + 5). What is the coefficient of x in the resulting polynomial?",
+    11,
+    1,
+    "6x² + 15x − 4x − 10 = 6x² + 11x − 10",
+    "",
+    "3*5-2*2"
+  ],
+  "C2.4": [
+    "对一切正实数 x，(x³)⁴ ÷ x⁵ = xⁿ。求整数 n。",
+    "For all positive real x, (x³)⁴ ÷ x⁵ = xⁿ. Find the integer n.",
+    7,
+    1,
+    "(x³)⁴ ÷ x⁵ = x^(3×4−5) = x⁷",
+    "",
+    "3*4-5"
+  ],
+  "C2.5": [
+    "联立方程 2x + 3y = 18 与 2x − y = 6，求 x。",
+    "Given the simultaneous equations 2x + 3y = 18 and 2x − y = 6, find x.",
+    9,
+    2,
+    "4y = 18 − 6 = 12 ⇒ y = 3 ⇒ 2x = 6 + 3 = 9 ⇒ x = 9/2",
+    "",
+    "(6+(18-6)/4)/2"
+  ],
+  "C2.6": [
+    "数轴上从 −4 到 3 的线段在 −4 处是空心圆，在 3 处是实心圆。这段范围内共有多少个整数？",
+    "A number line shows a segment from −4 to 3 with an open circle at −4 and a filled circle at 3. How many integers are represented?",
+    7,
+    1,
+    "−4 < x ≤ 3 ⇒ x ∈ {−3, −2, −1, 0, 1, 2, 3} (x ∈ ℤ)",
+    "",
+    "3-(-4)"
+  ],
+  "C2.7": [
+    "某二次数列前四项依次为 4、9、16、25。求第 12 项。",
+    "A quadratic sequence begins 4, 9, 16, 25. Find its 12th term.",
+    169,
+    1,
+    "u₁ = 2², u₂ = 3², u₃ = 4² ⇒ uₙ = (n+1)² ⇒ u₁₂ = 13² = 169",
+    "",
+    "(12+1)^2"
+  ],
+  "C2.9": [
+    "水箱水量与时间的关系图是一条直线。第 2 分钟有 74 升，第 8 分钟有 38 升。第 5 分钟有多少升水？",
+    "The graph of water volume against time is a straight line. There are 74 litres at minute 2 and 38 litres at minute 8. How many litres are there at minute 5?",
+    56,
+    1,
+    "5 = (2 + 8)/2 ⇒ V(5) = (74 + 38)/2 = 56 L",
+    "",
+    "74+(38-74)*(5-2)/(8-2)"
+  ],
+  "C2.10": [
+    "为曲线 y = −18/x（x ≠ 0）制作数值表。x = −4 时，表中的 y 值是多少？",
+    "A table is being made for the curve y = −18/x, x ≠ 0. What value of y belongs in the table at x = −4?",
+    9,
+    2,
+    "y = −18/(−4) = 18/4 = 9/2",
+    "",
+    "-18/(-4)"
+  ],
+  "C2.11": [
+    "某二次函数的图像与 x 轴交于 (−5, 0) 和 (9, 0)。若对称轴为 x = h，求 h。",
+    "A quadratic graph crosses the x-axis at (−5, 0) and (9, 0). Its axis of symmetry is x = h. Find h.",
+    2,
+    1,
+    "h = (−5 + 9)/2 = 2",
+    "",
+    "(-5+9)/2"
+  ],
+  "C3.1": [
+    "从点 (−6, 4) 出发，向右移动 9 个单位，再向下移动 7 个单位。终点的纵坐标是多少？",
+    "Starting at (−6, 4), move 9 units right and then 7 units down. What is the y-coordinate of the endpoint?",
+    -3,
+    1,
+    "(−6 + 9, 4 − 7) = (3, −3) ⇒ y = −3",
+    "",
+    "4-7"
+  ],
+  "C3.2": [
+    "画直线 y = −3x + 7 时，以 x = −2 和 x = 4 两处的点作图。横坐标较小的点的纵坐标是多少？",
+    "To draw y = −3x + 7 you plot points at x = −2 and x = 4. What is the y-coordinate of the point farther left?",
+    13,
+    1,
+    "−2 < 4 ⇒ y = −3 × (−2) + 7 = 13",
+    "",
+    "-3*(-2)+7"
+  ],
+  "C3.3": [
+    "在横纵方向每格均代表 1 单位的方格纸上，沿一条直线向右走 6 格时下降 9 格。求这条直线的斜率。",
+    "On a grid with one unit per square on each axis, a straight line falls 9 squares over a run of 6 squares to the right. Find its gradient.",
+    -3,
+    2,
+    "m = Δy/Δx = −9/6 = −3/2",
+    "",
+    "-9/6"
+  ],
+  "C3.5": [
+    "直线 y = 7x − 12 与 y 轴交于点 Q。求 Q 的纵坐标。",
+    "The straight line y = 7x − 12 meets the y-axis at Q. Find the y-coordinate of Q.",
+    -12,
+    1,
+    "x = 0 ⇒ y = 7 × 0 − 12 = −12",
+    "",
+    "7*0-12"
+  ],
+  "C3.6": [
+    "直线 y = mx + c 通过点 (3, −8)，且平行于直线 y = −5x + 4。求 c。",
+    "The line y = mx + c passes through (3, −8) and is parallel to y = −5x + 4. Find c.",
+    7,
+    1,
+    "m = −5 ⇒ −8 = −5 × 3 + c ⇒ c = −8 + 15 = 7",
+    "",
+    "-8-(-5)*3"
+  ]
+}

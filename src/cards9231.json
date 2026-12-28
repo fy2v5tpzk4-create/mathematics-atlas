@@ -1,0 +1,242 @@
+{
+  "1.1": [
+    "多项式的根",
+    "首项系数非零时，对多项式按根分解并比较系数。复根也要计入，重根按重数计。若新根为原根加 h，在原式中代入 x−h。",
+    "Factor a polynomial over the complex numbers and compare coefficients, counting each root with multiplicity. Replacing x by x−h shifts every root by h.",
+    "ax³+bx²+cx+d = a(x−u)(x−v)(x−w), a ≠ 0 ⇒ u+v+w = −b/a, uv+vw+wu = c/a, uvw = −d/a",
+    "x³−6x²+11x−6 = (x−1)(x−2)(x−3) ⇒ 1+2+3 = 6, 1×2×3 = 6",
+    "",
+    "1*2+2*3+3*1",
+    "auto"
+  ],
+  "1.2": [
+    "有理函数与图像",
+    "有理函数是两个多项式之比，分母为零的点始终排除。约分后剩下的实分母零点给出竖直渐近线。分子次数恰多一时用长除法找斜渐近线。",
+    "A rational function is a polynomial quotient. Exclude all original denominator zeros. Real zeros left in the reduced denominator give vertical asymptotes. When the numerator degree is one higher, division gives the slant asymptote.",
+    "f = Q + R/D, deg R < deg D ⇒ f(x)−Q(x) → 0  (|x| → ∞)",
+    "(x²+1)/(x−1) = x+1+2/(x−1) ⇒ x = 1, y = x+1",
+    "1.1",
+    "(x^2+1)/(x-1)",
+    "domain"
+  ],
+  "1.3": [
+    "级数求和",
+    "把相邻项写成差可使中间项抵消。先求有限部分和，再判断其是否有有限极限。无穷和等于存在的有限极限。",
+    "In a telescoping sum, consecutive terms cancel. First compute the finite partial sum. The series converges exactly when the partial sums have a finite limit.",
+    "Σᵣ₌₁ⁿ (uᵣ−uᵣ₊₁) = u₁−uₙ₊₁",
+    "1/[r(r+1)] = 1/r−1/(r+1) ⇒ S₄ = 1−1/5 = 4/5, S∞ = 1",
+    "",
+    "1/2+1/6+1/12+1/20",
+    "auto"
+  ],
+  "1.4": [
+    "矩阵与平面变换",
+    "方阵行列式非零才有逆。平面线性变换把面积乘以行列式的绝对值。对列向量，AB 先作 B，再作 A。",
+    "A square matrix is invertible exactly when its determinant is nonzero. A linear map scales area by the magnitude of its determinant. On columns AB applies B first, then A.",
+    "A = [a,b;c,d], Δ = ad−bc ≠ 0 ⇒ A⁻¹ = [d,−b;−c,a]/Δ",
+    "A = [2,1;1,1] ⇒ Δ = 1, A⁻¹ = [1,−1;−1,2]",
+    "",
+    "inv([2,1;1,1])",
+    "auto"
+  ],
+  "1.5": [
+    "极坐标",
+    "极径给出到极点的距离，极角给出从极轴转过的角度。面积公式使用弧度，积分范围要使区域仅被扫过一次。",
+    "For nonnegative radius r, the angle θ measures rotation from the polar axis. Use radians for area, with a continuous boundary sweeping the region once.",
+    "x = r cos θ, y = r sin θ, A = ½ ∫ₐᵇ r² dθ",
+    "r = 3, 0 ≤ θ ≤ π/2 ⇒ A = ½ × 9 × π/2 = 9π/4",
+    "",
+    "9*pi/4",
+    "auto"
+  ],
+  "1.6": [
+    "空间向量、直线与平面",
+    "平面内两条不平行方向向量的叉积可作法向量。把点与平面上一点的位移投影到单位法向量上，取绝对值得垂距。",
+    "The cross product of two nonparallel directions in a plane gives a normal. Project the displacement from the plane to a point onto the unit normal and take the absolute value.",
+    "n·r = d, n ≠ 0 ⇒ dist(P, Π) = |n·P−d| / ‖n‖",
+    "Π: 2x+y+2z = 3, P = (2,1,2) ⇒ |4+1+4−3|/√9 = 2",
+    "",
+    "abs(4+1+4-3)/sqrt(9)",
+    "auto"
+  ],
+  "1.7": [
+    "数学归纳法",
+    "先验证起点，再对任意整数 k ≥ n₀，假设命题在 k 成立并推出在 k+1 成立。试算只用于提出猜想。",
+    "Establish the base case. For arbitrary k ≥ n₀, assume P(k) and deduce P(k+1). Numerical trials can suggest a conjecture but do not establish the induction step.",
+    "P(n₀) ∧ ∀k ≥ n₀ [P(k) ⇒ P(k+1)] ⇒ ∀n ≥ n₀ P(n), n,k ∈ ℤ",
+    "Sₙ = Σᵣ₌₁ⁿ(2r−1). S₁ = 1². Sₖ = k² ⇒ Sₖ₊₁ = k²+2k+1 = (k+1)² ∴ Sₙ = n² (n ≥ 1)",
+    "1.3",
+    "1+3+5+7+9",
+    "auto"
+  ],
+  "2.1": [
+    "双曲函数",
+    "双曲正弦与余弦由指数函数定义。双曲余弦在实轴上至少为 1，取非负自变量分支才得到标准反函数。",
+    "Hyperbolic sine and cosine are defined by exponentials. Real cosh is at least one. Restrict its input to nonnegative values for the principal inverse.",
+    "sinh x = (eˣ−e⁻ˣ)/2, cosh x = (eˣ+e⁻ˣ)/2, cosh²x−sinh²x = 1",
+    "x = ln 2 ⇒ cosh x = (2+½)/2 = 5/4, sinh x = 3/4",
+    "",
+    "cosh(log(2))",
+    "auto"
+  ],
+  "2.2": [
+    "特征值与对角化",
+    "非零向量经方阵作用后变为自身的标量倍时，该标量是特征值。若能选出一组特征向量基，把它们按列排成 Q 就可对角化。",
+    "An eigenvector is a nonzero vector scaled by A. The scale is the eigenvalue. When eigenvectors form a basis, place them in the columns of Q in the order matching D.",
+    "Av = λv, det(A−λI) = 0, A = QDQ⁻¹ ⇒ Aⁿ = QDⁿQ⁻¹ (n ≥ 1)",
+    "A = [2,1;1,2] ⇒ (2−λ)²−1 = 0 ⇒ λ = 3,1; A[1;1] = [3;3]",
+    "1.4",
+    "[2,1;1,2]*[1;1]",
+    "auto"
+  ],
+  "2.3": [
+    "高阶导数与麦克劳林展开",
+    "在零点展开时，第 k 次幂的系数由第 k 阶导数决定。若附近有连续的 n+1 阶导数，可用余项估计截断误差。",
+    "Maclaurin coefficients use derivatives at zero. With n+1 continuous derivatives near zero, the remainder controls the local truncation error.",
+    "f(x) = Σₖ₌₀ⁿ f⁽ᵏ⁾(0)xᵏ/k! + O(xⁿ⁺¹), x → 0",
+    "cosh x = P₄(x)+O(x⁶), P₄(x) = 1+x²/2+x⁴/24 ⇒ P₄(0.2) ≈ 1.02006667, cosh(0.2) ≈ 1.02006676",
+    "2.1",
+    "1+0.2^2/2+0.2^4/24",
+    "auto"
+  ],
+  "2.4": [
+    "积分与弧长",
+    "将曲线细分并累加短弦的长度可导出弧长积分。连续可微的参数曲线按参数行进方向累计，重复描绘的部分会重复计长。",
+    "Add short chord lengths and pass to the limit to obtain arc length. A continuously differentiable parametrisation counts each traversal, including repeated arcs.",
+    "L = ∫ₐᵇ √[(dx/dt)²+(dy/dt)²] dt, a < b",
+    "x = 3t, y = 4t, 0 ≤ t ≤ 2 ⇒ L = 2√(9+16) = 10",
+    "2.3",
+    "2*sqrt(3^2+4^2)",
+    "auto"
+  ],
+  "2.5": [
+    "棣莫弗定理与单位根",
+    "复数相乘时模相乘，辐角相加。非零复数的整数次幂可直接把辐角乘以指数。求 n 次根时，先补上整周再除以 n。",
+    "Complex multiplication multiplies moduli and adds arguments. For a nonzero base, an integer power multiplies the argument by that integer. To take nth roots, add full turns before dividing the angle.",
+    "zⁿ = 1 ⇒ z = cos(2πk/n)+i sin(2πk/n), k = 0,…,n−1, n ∈ ℕ⁺",
+    "n = 4 ⇒ z ∈ {1,i,−1,−i}, (−i)⁴ = 1",
+    "1.5",
+    "(-i)^4",
+    "auto"
+  ],
+  "2.6": [
+    "线性微分方程",
+    "一阶线性方程在系数连续的区间上可乘以积分因子，使左侧成为乘积的导数。积分后用初值确定常数并代回检验。",
+    "For a first-order linear equation on an interval with continuous coefficients, an integrating factor turns the left side into a product derivative. Integrate, impose the initial value and substitute back.",
+    "y′+P(x)y = Q(x), μ = exp(∫P dx) ⇒ (μy)′ = μQ",
+    "y′+2y = 6, y(0) = 1 ⇒ (e²ˣy)′ = 6e²ˣ ⇒ y = 3−2e⁻²ˣ, y(1) ≈ 2.72933",
+    "2.3",
+    "3-2*exp(-2)",
+    "auto"
+  ],
+  "3.1": [
+    "抛体运动",
+    "忽略空气阻力，重力加速度竖直向下且恒定。以发射点为原点，水平方向速度恒定，向上为正时竖直速度每秒减少 g。",
+    "Model the projectile as a particle under uniform downward gravity with negligible drag. Measure displacement from launch with upward positive. Horizontal velocity remains constant.",
+    "x = uₓt, y = uᵧt−gt²/2, vᵧ = uᵧ−gt",
+    "u = (6,10) m/s, g = 10 m/s² ⇒ vᵧ = 0 ⇒ t = 1 s ⇒ (x,y) = (6,5) m",
+    "",
+    "10-10/2",
+    "auto"
+  ],
+  "3.2": [
+    "刚体平衡",
+    "共面力作用下，刚体平衡要求合力与关于任一点的总力矩都为零。力臂是支点到力的作用线的垂距。",
+    "For a rigid body under coplanar forces, equilibrium requires zero resultant force and zero net moment about any point. The lever arm is the perpendicular distance to the force line.",
+    "ΣFₓ = ΣFᵧ = 0, ΣM = 0, |M| = Fd⊥",
+    "↺ 12 N × 0.5 m = ↻ F × 0.3 m ⇒ F = 20 N",
+    "",
+    "12*0.5/0.3",
+    "auto"
+  ],
+  "3.3": [
+    "圆周运动",
+    "质点沿半径固定的圆运动时，合力的向心分量决定径向加速度。只有速率不变时切向加速度才恒为零。",
+    "For a particle on a circle of fixed radius, the inward component of the resultant force determines radial acceleration. Tangential acceleration vanishes throughout uniform circular motion.",
+    "v = rω, Fᵣ = mv²/r = mrω², r > 0",
+    "m = 2 kg, r = 3 m, ω = 4 rad/s ⇒ v = 12 m/s, Fᵣ = 96 N",
+    "",
+    "2*3*4^2",
+    "auto"
+  ],
+  "3.4": [
+    "胡克定律与弹性势能",
+    "轻弹性绳在比例限度内拉紧时，张力与伸长量成正比。松弛时没有张力。弹性势能等于张力对伸长量的积分。",
+    "For a taut light elastic string within its proportional range, tension varies linearly with extension. A slack string exerts no tension. Integrating the tension over extension gives the stored energy.",
+    "T = λx/l, E = λx²/(2l), l > 0, x ≥ 0",
+    "λ = 60 N, l = 2 m, x = 0.2 m ⇒ T = 6 N, E = 0.6 J",
+    "",
+    "60*0.2^2/(2*2)",
+    "auto"
+  ],
+  "3.5": [
+    "变力下的直线运动",
+    "沿固定正方向建立牛顿第二定律，质量恒定。阻力与速度成正比且方向相反时，速度随时间指数衰减。",
+    "Resolve Newton’s second law along a fixed axis for a constant mass. If the only force is linear drag opposing the velocity, the velocity decays exponentially.",
+    "m dv/dt = −kv ⇒ v(t) = v₀ exp(−kt/m), m,k > 0",
+    "m = 2 kg, k = 1 kg/s, v₀ = 10 m/s ⇒ v(2 s) = 10/e m/s ≈ 3.68 m/s",
+    "2.6",
+    "10/exp(1)",
+    "auto"
+  ],
+  "3.6": [
+    "碰撞与恢复系数",
+    "外冲量可忽略时总动量守恒。光滑球碰撞时沿碰撞法线应用恢复定律，切向速度分别不变。恢复系数是分离速率与接近速率之比。",
+    "Momentum is conserved for negligible external impulse. For smooth spheres, apply restitution along the line of centres and keep individual tangential velocities unchanged. The coefficient is separation speed divided by approach speed.",
+    "m₁u₁+m₂u₂ = m₁v₁+m₂v₂, v₂−v₁ = e(u₁−u₂), u₁ > u₂, 0 ≤ e ≤ 1",
+    "m₁ = m₂, u₁ = 4 m/s, u₂ = 0, e = ½ ⇒ v₁+v₂ = 4, v₂−v₁ = 2 ⇒ (v₁,v₂) = (1,3) m/s",
+    "",
+    "(4+0.5*4)/2",
+    "auto"
+  ],
+  "4.1": [
+    "连续随机变量",
+    "概率密度非负且总积分为 1。累积分布为从负无穷到指定点的密度积分。求函数的期望时，用密度加权，要求绝对期望有限。",
+    "A density is nonnegative and integrates to one. The CDF accumulates density from minus infinity. For a finite expectation, weight the function by the density and require absolute integrability.",
+    "F(x) = ∫₋∞ˣ f(t) dt, E[g(X)] = ∫ℝ g(x) f(x) dx",
+    "X ∈ (0,1), f(x) = 2x (0 < x < 1) ⇒ E[X²] = ∫₀¹ 2x³ dx = 1/2",
+    "",
+    "2/4",
+    "auto"
+  ],
+  "4.2": [
+    "正态与 t 推断",
+    "从正态总体独立同分布抽样，未知方差时，用样本标准差估计标准误。原假设成立且方差为正时，该标准化统计量服从 t 分布。",
+    "For an independent random sample from a normal population of unknown positive variance, estimate the standard error using the sample standard deviation. Under the null the statistic follows a t distribution.",
+    "H₀: μ = μ₀, t = (x̄−μ₀)/(s/√n), s > 0, ν = n−1",
+    "n = 9, x̄ = 12, s = 3, μ₀ = 10 ⇒ t = 2, ν = 8; |2| < t₀.₉₇₅,₈ ≈ 2.306 ⇒ 5% 双尾不拒绝 / do not reject, two-sided",
+    "4.1",
+    "(12-10)/(3/sqrt(9))",
+    "auto"
+  ],
+  "4.3": [
+    "卡方检验",
+    "用独立观察的分类频数与原假设期望频数比较，期望频数过小时应合理合并。独立性检验按行列边际求期望，统计量越大越不利于原假设。",
+    "Compare counts from independent observations to expected counts under the null. Combine sparse categories where justified. In a test of independence, margins determine expectations and large statistics count against the null.",
+    "Eᵢⱼ = RᵢCⱼ/N, χ² = Σ (O−E)²/E, ν = (r−1)(c−1)",
+    "O = [15,5;5,15] ⇒ Eᵢⱼ = 10, ν = 1, χ² = 4×25/10 = 10 > 3.841 ⇒ 5% 拒绝独立性 / reject independence",
+    "4.2",
+    "4*25/10",
+    "auto"
+  ],
+  "4.4": [
+    "非参数检验",
+    "独立配对差值来自连续分布，原假设中位数为零时，正负号等可能。符号检验统计正号数。符号秩检验另要求差值分布对称。",
+    "For independent pairs with identically distributed continuous differences of median zero under the null, either sign is equally likely. The sign test counts positives. The signed-rank test also assumes symmetry of differences.",
+    "H₀: median(D) = 0 ⇒ S = #{Dᵢ > 0} ∼ Bin(n, ½)",
+    "D = (1,3,2,5,4,7) ⇒ S = 6, p = 2P(S=6) = 2/64 = 0.03125 ⇒ 5% 双尾拒绝 / reject, two-sided",
+    "4.2",
+    "2/2^6",
+    "auto"
+  ],
+  "4.5": [
+    "概率生成函数",
+    "非负整数型随机变量的概率生成函数把各概率作为幂级数系数。独立变量之和对应生成函数相乘。在相应矩存在时，从左侧在 1 处求导可得阶乘矩。",
+    "A PGF encodes the probabilities of a nonnegative integer variable as coefficients. Independent sums correspond to products. Left derivatives at one give factorial moments when these are finite.",
+    "G(s) = E[s^X], |s| ≤ 1, E[X] = G′(1), Var(X) = G″(1)+G′(1)−G′(1)²",
+    "G(s) = (1+3s²)/4 ⇒ G′(1) = G″(1) = 3/2 ⇒ Var(X) = 3/2+3/2−9/4 = 3/4",
+    "",
+    "3/2+3/2-(3/2)^2",
+    "auto"
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "E4.1": [
+    "一个棱柱有 12 个面，两个底面是全等多边形。这个棱柱共有多少条棱？",
+    "A prism has 12 faces, including two congruent polygonal bases. How many edges does the prism have?",
+    30,
+    1,
+    "侧面有 12 − 2 = 10 个。两底面共 20 条棱，另有 10 条侧棱，合计 30 条。",
+    "There are 12 − 2 = 10 side faces. The bases contribute 20 edges and the sides join them with another 10.",
+    "3*(12-2)"
+  ],
+  "E4.2": [
+    "直三棱柱的展开图有两个全等的三角形，三边长分别为 5、12、13 cm，三个长方形的公共高度为 9 cm。求棱柱体积，单位 cm³。",
+    "The net of a right triangular prism has two congruent triangles with sides 5, 12 and 13 cm. The three rectangles share a height of 9 cm along the prism. Find its volume in cm³.",
+    270,
+    1,
+    "5² + 12² = 13² ⇒ A = 5 × 12/2 = 30 cm² ⇒ V = 30 × 9 = 270 cm³",
+    "",
+    "5*12*9/2"
+  ],
+  "E4.3": [
+    "地图比例尺为 1∶25000。从港口到灯塔沿方位角 060° 的直线在图上长 7.2 cm。灯塔在港口以北多少米？",
+    "On a 1 to 25 000 map, a lighthouse is 7.2 cm from a harbour on a bearing of 060°. How many metres north of the harbour is it?",
+    900,
+    1,
+    "7.2 × 25000/100 = 1800 m, 1800 cos 60° = 900 m",
+    "",
+    "7.2*25000/100*cos(pi/3)"
+  ],
+  "E4.4": [
+    "两个相似花瓶的外表面积为 128 cm² 和 288 cm²。小花瓶的容量为 320 mL，且内腔与外形按同一比例缩放。求大花瓶的容量，单位 mL。",
+    "Similar vases have outer surface areas of 128 cm² and 288 cm². Their cavities scale by the same linear factor as the exteriors. The smaller holds 320 mL. How many mL does the larger hold?",
+    1080,
+    1,
+    "k = √(288/128) = 3/2 ⇒ V = 320(3/2)³ = 1080 mL",
+    "",
+    "320*sqrt(288/128)^3"
+  ],
+  "E4.5": [
+    "一个直棱柱的底面是正五边形。整个立体共有多少个镜面对称平面？",
+    "A right prism has regular pentagonal bases. How many planes of reflection symmetry does the solid have?",
+    6,
+    1,
+    "正五边形的 5 条对称轴各确定一个纵向对称面，另有一个平行于底面的中间对称面。",
+    "Each of the 5 axes of symmetry of the pentagon gives a longitudinal mirror plane. The plane halfway between the bases adds one more.",
+    "5+1"
+  ],
+  "E4.6": [
+    "凸正多边形的每个内角是相邻外角的 8 倍。这个多边形有几条边？",
+    "In a convex regular polygon each interior angle is eight times its adjacent exterior angle. How many sides has the polygon?",
+    18,
+    1,
+    "8x + x = 180° ⇒ x = 20° ⇒ n = 360°/20° = 18",
+    "",
+    "360/(180/(8+1))"
+  ],
+  "E4.7": [
+    "圆心为 O，A、B、C 是圆上不同的点，C 在 AB 的劣弧上。若较小的 ∠AOB 为 124°，求 ∠ACB 的度数。",
+    "Distinct points A, B and C lie on a circle with centre O. C lies on the minor arc AB. The smaller angle AOB is 124°. Find angle ACB in degrees.",
+    118,
+    1,
+    "∠ACB 所对的是优弧 AB，因此 ∠ACB = (360° − 124°)/2 = 118°。",
+    "Angle ACB intercepts the major arc AB, so it equals (360° − 124°)/2 = 118°.",
+    "(360-124)/2"
+  ],
+  "E4.8": [
+    "从圆外一点 P 引两条切线，切点为 A 和 B。已知 AB = 16 cm，三角形 PAB 的周长为 56 cm。求 PA 的长度，单位 cm。",
+    "Tangents from an external point P touch a circle at A and B. AB is 16 cm and triangle PAB has perimeter 56 cm. Find PA in cm.",
+    20,
+    1,
+    "PA = PB ⇒ 2PA + 16 = 56 ⇒ PA = 20 cm",
+    "",
+    "(56-16)/2"
+  ],
+  "E5.1": [
+    "蓄水池的进水流量恒为每秒 0.035 m³，持续 4 分 20 秒。求流入的水量，单位 L。",
+    "A tank receives water at 0.035 m³ per second for 4 minutes 20 seconds. How many litres enter the tank?",
+    9100,
+    1,
+    "t = 4 × 60 + 20 = 260 s ⇒ V = 0.035 × 260 × 1000 = 9100 L",
+    "",
+    "0.035*(4*60+20)*1000"
+  ],
+  "E5.2": [
+    "梯形的两条平行边长之比为 3∶7，高为 8 cm，面积为 180 cm²。求较长的平行边，单位 cm。",
+    "The parallel sides of a trapezium are in the ratio 3 to 7. The perpendicular height is 8 cm and the area is 180 cm². Find the longer parallel side in cm.",
+    63,
+    2,
+    "(3x + 7x) × 8/2 = 180 ⇒ x = 4.5 ⇒ 7x = 31.5 cm",
+    "",
+    "180*2/8*7/(3+7)"
+  ],
+  "E5.3": [
+    "半径为 15 cm 的扇形弧长为 7π cm。求该扇形圆心角的度数。",
+    "A sector of radius 15 cm has arc length 7π cm. Find its central angle in degrees.",
+    84,
+    1,
+    "θ/360° = 7π/(2π × 15) ⇒ θ = 84°",
+    "",
+    "360*7/(2*15)"
+  ],
+  "E5.4": [
+    "将一个底面半径 6 cm、高 8 cm 的实心圆锥熔化，铸成半径均为 2 cm 的实心球。没有损耗，能铸成几个球？",
+    "A solid cone of radius 6 cm and height 8 cm is melted down to make solid spheres of radius 2 cm. If no material is lost, how many spheres are made?",
+    9,
+    1,
+    "V₁ = π × 6² × 8/3 = 96π, V₂ = 4π × 2³/3 ⇒ V₁/V₂ = 9",
+    "",
+    "(6^2*8/3)/(4*2^3/3)"
+  ],
+  "E5.5": [
+    "一个封闭胶囊由半径为 3 cm、长为 11 cm 的圆柱和两个同半径的半球形端盖组成。外表面积为 kπ cm²，求 k。",
+    "A closed capsule consists of an 11 cm long cylinder of radius 3 cm with a hemispherical cap of the same radius at each end. Its external area is kπ cm². Find k.",
+    102,
+    1,
+    "S = 2πrh + 4πr² = (2 × 3 × 11 + 4 × 3²)π cm² ⇒ k = 102",
+    "",
+    "2*3*11+4*3^2"
+  ],
+  "E6.1": [
+    "一架 25 m 长的梯子靠在竖直墙上，底端距墙 7 m。将底端沿水平地面向外移 8 m，梯顶仍靠墙。梯顶下降多少米？",
+    "A 25 m ladder rests against a vertical wall with its foot 7 m from the wall. The foot moves 8 m farther out along level ground while the top stays against the wall. How many metres does the top descend?",
+    4,
+    1,
+    "h₁ = √(25² − 7²) = 24, h₂ = √(25² − 15²) = 20 ⇒ Δh = 24 − 20 = 4 m",
+    "",
+    "sqrt(25^2-7^2)-sqrt(25^2-(7+8)^2)"
+  ],
+  "E6.2": [
+    "从水平地面上离塔底 37 m 的位置看竖直塔顶，仰角为 45°。观察者眼睛离地 1.6 m。求塔高，单位 m。",
+    "An observer on level ground 37 m from the foot of a vertical tower sees its top at an angle of elevation of 45°. Eye level is 1.6 m above ground. Find the tower height in metres.",
+    193,
+    5,
+    "(h − 1.6)/37 = tan 45° = 1 ⇒ h = 38.6 m",
+    "",
+    "37*tan(pi/4)+1.6"
+  ],
+  "E6.3": [
+    "不用计算器，求 (sin 60° × cos 30° − sin² 30°) ÷ cos 60° 的精确值。",
+    "Without a calculator, find the exact value of (sin 60° × cos 30° − sin² 30°) ÷ cos 60°.",
+    1,
+    1,
+    "[(√3/2)² − (1/2)²] ÷ (1/2) = (3/4 − 1/4) × 2 = 1",
+    "",
+    "(sin(pi/3)*cos(pi/6)-sin(pi/6)^2)/cos(pi/3)"
+  ],
+  "E6.4": [
+    "在 0° ≤ x ≤ 360° 内，方程 2 cos x + 1 = 0 的两个解相差多少度？",
+    "How many degrees apart are the two solutions of 2 cos x + 1 = 0 for 0° ≤ x ≤ 360°?",
+    120,
+    1,
+    "cos x = −1/2 ⇒ x = 120°, 240° ⇒ 240° − 120° = 120°",
+    "",
+    "360-2*acos(-1/2)*180/pi"
+  ],
+  "E6.5": [
+    "三角形 ABC 中 AB = 7 cm，AC = 8 cm，∠BAC = 120°。求 BC 的长度，单位 cm。",
+    "In triangle ABC, AB = 7 cm, AC = 8 cm and angle BAC = 120°. Find BC in cm.",
+    13,
+    1,
+    "BC² = 7² + 8² − 2 × 7 × 8 cos 120° = 169 ⇒ BC = 13 cm",
+    "",
+    "sqrt(7^2+8^2-2*7*8*cos(2*pi/3))"
+  ],
+  "E6.6": [
+    "长方体底面长 12 cm、宽 9 cm，高 8 cm。体对角线与底面的夹角为 θ。求 tan θ 的精确值。",
+    "A cuboid has a 12 cm by 9 cm base and height 8 cm. A body diagonal makes angle θ with the base plane. Find the exact value of tan θ.",
+    8,
+    15,
+    "d = √(12² + 9²) = 15 cm ⇒ tan θ = 8/15",
+    "",
+    "8/sqrt(12^2+9^2)"
+  ],
+  "E7.1": [
+    "点 (5,−2) 绕原点逆时针旋转 90°，再以 (1,1) 为中心按比例因子 −2 作位似变换。求最终像的纵坐标。",
+    "Rotate (5,−2) anticlockwise by 90° about the origin, then enlarge the image by scale factor −2 with centre (1,1). Find the final y-coordinate.",
+    -7,
+    1,
+    "(5,−2) ↦ (2,5) ⇒ y = 1 + (−2)(5 − 1) = −7",
+    "",
+    "1-2*(5-1)"
+  ],
+  "E7.2": [
+    "已知向量 a = (3,−4)，b = (−2,5)。若 2a + kb 的横分量为 14，求 k。",
+    "Vectors a = (3,−4) and b = (−2,5) are given. The horizontal component of 2a + kb is 14. Find k.",
+    -4,
+    1,
+    "2 × 3 − 2k = 14 ⇒ −2k = 8 ⇒ k = −4",
+    "",
+    "(14-2*3)/(-2)"
+  ],
+  "E7.3": [
+    "向量 v = (−8,15)。求向量 −3v 的模。",
+    "Vector v = (−8,15). Find the magnitude of −3v.",
+    51,
+    1,
+    "|−3v| = 3√(8² + 15²) = 3 × 17 = 51",
+    "",
+    "sqrt((-3*(-8))^2+(-3*15)^2)"
+  ],
+  "E7.4": [
+    "A 和 B 的位置向量分别为 (−5,4) 和 (16,−3)。点 P 在线段 AB 上，AP∶PB = 2∶5。求 P 的横坐标。",
+    "A and B have position vectors (−5,4) and (16,−3). Point P divides segment AB internally in the ratio AP to PB of 2 to 5. Find the x-coordinate of P.",
+    1,
+    1,
+    "x = −5 + (2/7)(16 − (−5)) = −5 + 6 = 1",
+    "",
+    "(5*(-5)+2*16)/(2+5)"
+  ],
+  "E8.1": [
+    "从 1 到 30 的整数中等可能地抽取一个。它既不是 3 的倍数也不是 5 的倍数的概率是多少？",
+    "An integer is chosen uniformly from 1 to 30 inclusive. What is the probability that it is a multiple of neither 3 nor 5?",
+    8,
+    15,
+    "P = 1 − (10 + 6 − 2)/30 = 16/30 = 8/15",
+    "",
+    "1-(30/3+30/5-30/15)/30"
+  ],
+  "E8.2": [
+    "从一批灯泡中随机抽检 240 个，发现 9 个不合格。用此相对频率估计同批另 1600 个灯泡中的不合格数量。",
+    "A random sample of 240 bulbs from a batch contains 9 defective bulbs. Use this relative frequency to estimate the number of defective bulbs in another 1600 from the same batch.",
+    60,
+    1,
+    "p̂ = 9/240 = 3/80 ⇒ 1600 × 3/80 = 60",
+    "",
+    "1600*9/240"
+  ],
+  "E8.3": [
+    "袋中只有 5 枚红筹码和 3 枚蓝筹码。随机抽取两枚，不放回。两枚颜色不同的概率是多少？",
+    "A bag contains only 5 red and 3 blue counters. Two are drawn at random without replacement. What is the probability they have different colours?",
+    15,
+    28,
+    "P = (5/8)(3/7) + (3/8)(5/7) = 30/56 = 15/28",
+    "",
+    "1-5/8*4/7-3/8*2/7"
+  ],
+  "E8.4": [
+    "掷两枚相互独立的公平六面骰，每枚标有 1 至 6。已知点数之和为 8，至少一枚点数为 5 的概率是多少？",
+    "Two independent fair dice numbered 1 to 6 are rolled. Given a total of 8, what is the probability that at least one die shows 5?",
+    2,
+    5,
+    "和为 8 的五个等可能结果为 (2,6)、(3,5)、(4,4)、(5,3)、(6,2)。其中两个结果含 5，所求概率为 2/5。",
+    "The five equally likely pairs totalling 8 are (2,6), (3,5), (4,4), (5,3) and (6,2). Two include a 5, so the probability is 2/5.",
+    "2/(6-2+1)"
+  ],
+  "E9.1": [
+    "在 70 位受访者的双向表中，42 位是学生，其余是职员。31 位骑车通勤，其中 19 位是学生。有多少位职员不骑车通勤？",
+    "A two-way table covers 70 people. Of these, 42 are students and the rest staff. Of the 31 who cycle to work or study, 19 are students. How many staff do not cycle?",
+    16,
+    1,
+    "(70 − 42) − (31 − 19) = 28 − 12 = 16",
+    "",
+    "70-42-(31-19)"
+  ],
+  "E9.2": [
+    "甲班 24 人中 18 人达标，乙班 40 人中 26 人达标。甲班的达标率比乙班高多少个百分点？",
+    "In class A, 18 of 24 learners meet a target. In class B, 26 of 40 do. By how many percentage points does the rate in A exceed that in B?",
+    10,
+    1,
+    "100 × (18/24 − 26/40) = 75 − 65 = 10",
+    "",
+    "100*(18/24-26/40)"
+  ],
+  "E9.3": [
+    "等待时间 t（分钟）分三组，0 ≤ t < 4 有 6 人，4 ≤ t < 10 有 9 人，10 ≤ t < 20 有 5 人。用组中值估算平均等待时间，单位为分钟。",
+    "Waiting times t in minutes are grouped as follows. Six people have 0 ≤ t < 4, nine have 4 ≤ t < 10 and five have 10 ≤ t < 20. Use class midpoints to estimate the mean in minutes.",
+    15,
+    2,
+    "(6 × 2 + 9 × 7 + 5 × 15)/(6 + 9 + 5) = 150/20 = 7.5",
+    "",
+    "(6*(0+4)/2+9*(4+10)/2+5*(10+20)/2)/(6+9+5)"
+  ],
+  "E9.4": [
+    "茎叶图的键为 4|2 = 42。三行数据为 3|1 5 8，4|0 2 6 7，5|2 4 9。求中位数。",
+    "An ordered stem-and-leaf diagram has key 4|2 = 42. Its three rows are 3|1 5 8, 4|0 2 6 7 and 5|2 4 9. Find the median.",
+    44,
+    1,
+    "n = 10 ⇒ (x₅ + x₆)/2 = (42 + 46)/2 = 44",
+    "",
+    "(42+46)/2"
+  ],
+  "E9.5": [
+    "散点图上画出的最佳拟合直线经过 (2,31) 和 (10,15)。用这条直线估计 x = 7 时的 y 值。",
+    "A drawn line of best fit on a scatter diagram passes through (2,31) and (10,15). Use this line to estimate y when x = 7.",
+    21,
+    1,
+    "m = (15 − 31)/(10 − 2) = −2 ⇒ y = 31 − 2(7 − 2) = 21",
+    "",
+    "31+(15-31)/(10-2)*(7-2)"
+  ],
+  "E9.6": [
+    "一幅累计频数图记录了 80 个用时。横轴单位为秒，图中 (20,48) 与 (30,68) 间为直线段。按累计频数为总数的四分之三读取上四分位数，单位为秒。",
+    "A cumulative frequency diagram represents 80 times, with seconds on the horizontal axis. Its graph is straight between (20,48) and (30,68). Estimate the upper quartile in seconds using cumulative frequency three quarters of the total.",
+    26,
+    1,
+    "F = 80 × 3/4 = 60 ⇒ Q₃ = 20 + (60 − 48)(30 − 20)/(68 − 48) = 26",
+    "",
+    "20+(80*3/4-48)*(30-20)/(68-48)"
+  ],
+  "E9.7": [
+    "直方图中，组 2 ≤ x < 6 的频数为 18。组 6 ≤ x < 16 的柱高为前一组的三分之二。求后一组的频数。",
+    "In a histogram the class 2 ≤ x < 6 has frequency 18. The bar for 6 ≤ x < 16 is two thirds as high as the first bar. Find the frequency for the second class.",
+    30,
+    1,
+    "D₁ = 18/4 = 4.5 ⇒ D₂ = 4.5 × 2/3 = 3 ⇒ f₂ = 3 × 10 = 30",
+    "",
+    "18/(6-2)*2/3*(16-6)"
+  ]
+}

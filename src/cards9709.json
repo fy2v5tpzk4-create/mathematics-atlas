@@ -1,0 +1,382 @@
+{
+  "1.1": [
+    "二次式",
+    "实系数且 a≠0 时，判别式正、零、负分别对应两个、一个、零个不同实根。",
+    "For real coefficients and nonzero a, positive, zero and negative discriminants give two, one and no distinct real roots respectively.",
+    "ax²+bx+c=0, Δ=b²−4ac",
+    "x²−7x+12=0 ⇒ (x−3)(x−4)=0 ⇒ x∈{3,4}",
+    "",
+    "x^2-7*x+12=0",
+    "solve"
+  ],
+  "1.2": [
+    "函数",
+    "函数给每个输入唯一的输出。要在值域上定义反函数，原函数必须一一对应到该值域。",
+    "A function assigns one output to each input. An inverse on its image requires distinct inputs to give distinct outputs.",
+    "f⁻¹(f(x))=x",
+    "f(x)=x², x≥0 ⇒ f⁻¹(9)=√9=3",
+    "1.1",
+    "sqrt(9)",
+    "auto"
+  ],
+  "1.3": [
+    "坐标几何",
+    "圆上各点到圆心的距离都等于半径 r>0。平方式可直接读出圆心。",
+    "A circle consists of points a fixed distance r>0 from its centre (h,k). Read the centre from the squared differences.",
+    "(x−h)²+(y−k)²=r²",
+    "(h,k)=(1,2), (x,y)=(4,6) ⇒ r=√(3²+4²)=5",
+    "1.1",
+    "sqrt((4-1)^2+(6-2)^2)",
+    "auto"
+  ],
+  "1.4": [
+    "弧度制",
+    "弧度数等于弧长与半径之比。普通扇形取 0≤θ≤2π，半径为正。",
+    "Radian measure is arc length divided by radius. For a sector use positive r and 0≤θ≤2π.",
+    "s=rθ, A=r²θ/2",
+    "r=6 cm, θ=π/3 ⇒ s=2π cm, A=6π cm²",
+    "1.3",
+    "6^2*pi/3/2",
+    "auto"
+  ],
+  "1.5": [
+    "三角函数",
+    "单位圆上的横纵坐标分别是余弦和正弦。求解时须保留指定区间内各个象限的解。",
+    "Cosine and sine are the horizontal and vertical coordinates on the unit circle. Check every quadrant in the required interval.",
+    "cos²x+sin²x=1",
+    "sin x=1/2, 0≤x<2π ⇒ x∈{π/6,5π/6}",
+    "1.4",
+    "sin(5*pi/6)",
+    "auto"
+  ],
+  "1.6": [
+    "级数",
+    "等比数列相邻项满足固定倍数关系。首项 a≠0 时，无穷和仅在公比的绝对值小于 1 时收敛。",
+    "Each term of a geometric sequence is r times its predecessor. For nonzero first term a, the series converges exactly when the magnitude of r is below one.",
+    "uₙ=arⁿ⁻¹, S∞=a/(1−r) for −1<r<1",
+    "6+3+1.5+…=6/(1−1/2)=12",
+    "",
+    "6/(1-1/2)",
+    "auto"
+  ],
+  "1.7": [
+    "微分",
+    "导数是割线斜率在增量趋于零时的有限极限。对正整数幂可使用幂法则。",
+    "The derivative is the finite limit of secant slopes as the increment tends to zero. The power rule below holds for positive integer n.",
+    "d(xⁿ)/dx=nxⁿ⁻¹",
+    "y=x³−3x ⇒ y′=3x²−3 ⇒ y′(2)=9",
+    "1.2",
+    "x^3-3*x",
+    "diff"
+  ],
+  "1.8": [
+    "积分",
+    "若连续函数有原函数 F，定积分等于 F 的端点值之差。积累的是有向面积。",
+    "For continuous f with antiderivative F, the definite integral gives signed area by subtracting endpoint values of F.",
+    "∫ₐᵇ f(x)dx=F(b)−F(a)",
+    "∫₁³ 3x²dx=[x³]₁³=27−1=26",
+    "1.7",
+    "3*x^2",
+    "integrate"
+  ],
+  "2.1": [
+    "代数与余式",
+    "多项式除以 x−a 的余数是 P(a)。余数为零恰好说明 x−a 为因式。",
+    "Dividing a polynomial P by x−a gives remainder P(a). A zero remainder identifies a factor.",
+    "P(x)=(x−a)Q(x)+P(a)",
+    "P(x)=x³−5x+2 ⇒ P(2)=8−10+2=0",
+    "1.1",
+    "2^3-5*2+2",
+    "auto"
+  ],
+  "2.2": [
+    "指数与对数",
+    "对数给出取得真数所需的指数。实数范围内真数和底数均为正，底数不得为 1。",
+    "A logarithm gives the exponent needed to obtain its argument. Both base and argument must be positive and the base must differ from one.",
+    "aˣ=b ⇔ x=ln(b)/ln(a)",
+    "3ˣ=81 ⇒ x=ln(81)/ln(3)=4",
+    "1.2",
+    "log(81)/log(3)",
+    "auto"
+  ],
+  "2.3": [
+    "三角恒等式",
+    "用和角公式可把特殊角的和转化为已知的正弦、余弦值。两个角须用相同单位。",
+    "The addition formula expresses a sine using simpler angles. Use a consistent angle unit.",
+    "sin(u+v)=sin u cos v+cos u sin v",
+    "sin(π/4+π/6)=(√6+√2)/4",
+    "1.5",
+    "sin(pi/4+pi/6)",
+    "auto"
+  ],
+  "2.4": [
+    "乘积求导",
+    "两个函数在同一点可导时，乘积的导数由两项之和构成，各项只对一个因子求导。",
+    "For two functions differentiable at a point, differentiate each factor in turn and add the resulting terms.",
+    "(uv)′=u′v+uv′",
+    "y=x sin x ⇒ y′=sin x+x cos x (rad)",
+    "1.7",
+    "x*sin(x)",
+    "diff"
+  ],
+  "2.5": [
+    "梯形积分",
+    "将区间分割成 n 个等宽小区间，用直线连接相邻采样点，累加梯形的有向面积。",
+    "Split the interval into n equal parts and connect adjacent samples by straight segments. Sum signed trapezium areas.",
+    "h=(b−a)/n, T=h(y₀+2Σₖ₌₁ⁿ⁻¹yₖ+yₙ)/2",
+    "y=x², [0,2], n=2 ⇒ T=(0+2×1+4)/2=3",
+    "1.8",
+    "(0+2*1+4)/2",
+    "auto"
+  ],
+  "2.6": [
+    "方程的数值解",
+    "连续函数若在区间两端异号，则内部至少有一个零点。区间内可能有多个零点。",
+    "Opposite endpoint signs guarantee at least one interior root for a continuous function. The root need not be unique.",
+    "f(a)f(b)<0, a<b ⇒ ∃c∈(a,b), f(c)=0",
+    "f(x)=x³−5 ⇒ f(1)f(2)=(−4)×3=−12 ⇒ 1<∛5<2",
+    "1.2",
+    "(1^3-5)*(2^3-5)",
+    "auto"
+  ],
+  "3.1": [
+    "代数与部分分式",
+    "两个不同一次因式相乘作分母时，真分式可拆成两个部分分式。保留原分母的限制。",
+    "For distinct a and b, split a proper fraction with two linear factors. Keep x different from both roots.",
+    "1/[(x−a)(x−b)]=[1/(x−a)−1/(x−b)]/(a−b)",
+    "x=5 ⇒ 1/[(5−2)(5−1)]=1/3−1/4=1/12",
+    "1.1",
+    "1/3-1/4",
+    "auto"
+  ],
+  "3.2": [
+    "对数与线性化",
+    "若正量之间满足幂律，对两边取自然对数可得到一条直线，斜率就是幂指数。",
+    "For a power law with x, y and k positive, plotting ln y against ln x gives a line whose slope is the exponent.",
+    "y=kxⁿ ⇒ ln y=ln k+n ln x",
+    "(1,2),(4,32) ⇒ n=ln(32/2)/ln(4/1)=2",
+    "1.3",
+    "log(32/2)/log(4)",
+    "auto"
+  ],
+  "3.3": [
+    "三角合成",
+    "同频正余弦可合成为一个移相正弦。系数不全为零时，振幅取正，按系数符号选择相位象限。",
+    "Combine sine and cosine of the same argument. Unless both coefficients vanish, use positive amplitude and select the quadrant from both signs.",
+    "a sin x+b cos x=R sin(x+φ), (a,b)=R(cos φ,sin φ)",
+    "3 sin x+4 cos x ⇒ R=√(3²+4²)=5, φ=arctan(4/3)",
+    "1.5",
+    "sqrt(3^2+4^2)",
+    "auto"
+  ],
+  "3.4": [
+    "参数方程微分",
+    "若两坐标均对参数可导，且横坐标导数非零，曲线斜率等于纵横坐标导数之比。",
+    "For differentiable parametric coordinates, divide their derivatives to get the slope wherever dx/dt is nonzero.",
+    "dy/dx=(dy/dt)/(dx/dt)",
+    "x=t², y=t³, t=2 ⇒ dy/dx=12/4=3",
+    "1.7",
+    "(3*2^2)/(2*2)",
+    "auto"
+  ],
+  "3.5": [
+    "分部积分",
+    "把乘积求导法则反向使用。对连续可微函数，选择使剩余积分较简单的 u 和 dv。",
+    "Reverse the product rule. For continuously differentiable functions choose u and dv to simplify the remaining integral.",
+    "∫u dv=uv−∫v du",
+    "∫₀¹ xeˣ dx=[(x−1)eˣ]₀¹=0−(−1)=1",
+    "1.8",
+    "(1-1)*exp(1)-(0-1)*exp(0)",
+    "auto"
+  ],
+  "3.6": [
+    "不动点迭代",
+    "将方程写成不动点形式。从初值重复代入。若区间闭合、映射保持该区间且为压缩映射，则迭代收敛。",
+    "Rearrange into fixed-point form and repeatedly substitute. A contraction mapping a closed interval into itself guarantees convergence from that interval.",
+    "xₙ₊₁=g(xₙ)",
+    "g(x)=(x+6)/3, x₀=0 ⇒ x₁=2, x₂=8/3, xₙ→3",
+    "1.2",
+    "(2+6)/3",
+    "auto"
+  ],
+  "3.7": [
+    "向量",
+    "实向量的数量积等于对应分量乘积之和。两个非零向量的数量积为零恰好表示垂直。",
+    "The scalar product adds corresponding component products. Two nonzero vectors are perpendicular exactly when it vanishes.",
+    "a·b=‖a‖‖b‖cos θ",
+    "(1,2,3)·(4,1,−2)=4+2−6=0",
+    "1.5",
+    "dot([1,2,3],[4,1,-2])",
+    "auto"
+  ],
+  "3.8": [
+    "微分方程",
+    "变化率与当前值成正比时，常数 k 决定增长或衰减。分离变量时要另查零解。",
+    "With rate proportional to current value and constant k, the sign of k determines growth or decay of the magnitude. Check y=0 separately when dividing by y.",
+    "dy/dt=ky, y(0)=A ⇒ y=Aeᵏᵗ",
+    "A=8, k=−ln 2 ⇒ y(3)=8e^(−3 ln 2)=1",
+    "1.8",
+    "8*exp(-3*log(2))",
+    "auto"
+  ],
+  "3.9": [
+    "复数",
+    "复数在复平面上对应点 (a,b)，其中 a,b 为实数。模是到原点的距离，零没有辐角。",
+    "A complex number corresponds to the point (a,b) for real a,b. Its modulus measures distance from the origin. Zero has no argument.",
+    "z=a+bi, i²=−1, ‖z‖=√(a²+b²)",
+    "z=−5+12i ⇒ ‖z‖=√(25+144)=13",
+    "1.3",
+    "sqrt((-5)^2+12^2)",
+    "auto"
+  ],
+  "4.1": [
+    "力与平衡",
+    "质点平衡时各方向合力为零。光滑斜面上的支持力垂直于斜面。若只有重力和沿斜面的拉力及支持力，可沿斜面分解。",
+    "A particle in equilibrium has zero resultant. On a smooth incline the contact force is normal. With only weight, normal reaction and upslope tension, resolve along the slope.",
+    "T=mg sin θ",
+    "m=2 kg, g=10 m/s², θ=π/6 ⇒ T=10 N",
+    "1.5",
+    "2*10*sin(pi/6)",
+    "auto"
+  ],
+  "4.2": [
+    "直线运动",
+    "选定正方向后，速度和加速度带符号。只有加速度恒定时才能直接使用下列位移公式。",
+    "Choose a positive direction and use signed velocity and acceleration. This displacement formula requires constant acceleration.",
+    "s=ut+at²/2",
+    "u=3 m/s, a=−1 m/s², t=4 s ⇒ s=12−8=4 m",
+    "1.1",
+    "3*4-4^2/2",
+    "auto"
+  ],
+  "4.3": [
+    "动量",
+    "动量等于质量乘速度。系统所受外力总冲量为零时，总动量守恒。下式描述碰撞后粘在一起的两物体。",
+    "Momentum equals mass times velocity. With zero net external impulse, total momentum is conserved. Here two bodies stick together after collision.",
+    "m₁u₁+m₂u₂=(m₁+m₂)v",
+    "2 kg × 5 m/s + 3 kg × 0 m/s = 5 kg × v ⇒ v=2 m/s",
+    "4.2",
+    "(2*5+3*0)/(2+3)",
+    "auto"
+  ],
+  "4.4": [
+    "牛顿运动定律",
+    "在惯性参考系中，质量恒定时，合力等于质量乘加速度。沿选定方向列方程时，各力取带符号分量。",
+    "For constant mass in an inertial frame, resultant force equals mass times acceleration. Resolve all forces with signs along the chosen axis.",
+    "ΣFₓ=maₓ",
+    "14 N−6 N=4 kg × a ⇒ a=2 m/s²",
+    "4.1",
+    "(14-6)/4",
+    "auto"
+  ],
+  "4.5": [
+    "能量、功和功率",
+    "恒力做功等于力在位移方向上的分量乘位移大小。平均功率是总功与正时间间隔之比。",
+    "Work by a constant force equals its component along the displacement times distance displaced. Average power divides work by elapsed time.",
+    "W=Fs cos θ, P̄=W/Δt",
+    "F=12 N, s=5 m, θ=π/3 ⇒ W=30 J ⇒ P̄=30 J/6 s=5 W",
+    "4.4",
+    "12*5*cos(pi/3)/6",
+    "auto"
+  ],
+  "5.1": [
+    "数据表示",
+    "直方图以面积表示频数。组距不等时，应以频数除以正组距求频数密度作为柱高。",
+    "A histogram represents frequency by area. For unequal positive class widths, use frequency density as bar height.",
+    "d=f/(b−a), a≤x<b",
+    "[10,16), f=24 ⇒ d=24/6=4",
+    "",
+    "(24)/(16-10)",
+    "auto"
+  ],
+  "5.2": [
+    "排列与组合",
+    "从 n 个不同对象中无放回选 r 个，不考虑顺序用组合数。n 和 r 均为整数，0≤r≤n。",
+    "For an unordered selection of r distinct objects from n without replacement, use combinations. The counts are integers with 0≤r≤n.",
+    "C(n,r)=n!/[r!(n−r)!]",
+    "C(8,3)=8×7×6/(3×2×1)=56",
+    "",
+    "combinations(8,3)",
+    "auto"
+  ],
+  "5.3": [
+    "概率",
+    "条件概率将样本空间限制在已知事件 B 内，要求 B 的概率为正。",
+    "Conditional probability restricts attention to outcomes in event B. The probability of B must be positive.",
+    "P(A given B)=P(A∩B)/P(B)",
+    "P(A∩B)=0.15, P(B)=0.6 ⇒ P(A given B)=1/4",
+    "5.2",
+    "0.15/0.6",
+    "auto"
+  ],
+  "5.4": [
+    "离散随机变量",
+    "固定次数的独立试验中，每次成功概率均为 p。成功总次数服从二项分布，以下为 0<p<1 的概率质量。",
+    "Count successes in n independent trials with the same success probability p. The binomial mass below applies for 0<p<1 and integer k from 0 to n.",
+    "P(X=k)=C(n,k)pᵏ(1−p)ⁿ⁻ᵏ",
+    "X∼B(4,1/2) ⇒ P(X=2)=6/16=3/8",
+    "5.3",
+    "combinations(4,2)*(1/2)^4",
+    "auto"
+  ],
+  "5.5": [
+    "正态分布",
+    "用正标准差 σ 将正态变量与其均值之差标准化，得到均值为零、方差为一的标准正态变量。",
+    "For a normal variable subtract its mean and divide by its positive standard deviation σ. The result has the standard normal distribution.",
+    "X∼N(μ,σ²) ⇒ Z=(X−μ)/σ∼N(0,1)",
+    "X∼N(50,16) ⇒ P(X≤56)=P(Z≤1.5), (56−50)/4=1.5",
+    "5.3",
+    "(56-50)/4",
+    "auto"
+  ],
+  "6.1": [
+    "泊松分布",
+    "在恒定平均速率、互不相交区间计数独立且极短区间内多次事件概率可忽略的模型中，区间计数服从泊松分布。",
+    "Model counts with constant rate, independent counts in disjoint intervals and negligible probability of multiple events in a tiny interval. λ>0 is the expected count.",
+    "P(X=k)=e^(−λ)λᵏ/k!, k=0,1,…",
+    "λ=2 ⇒ P(X=0)=e⁻²≈0.135335",
+    "5.4",
+    "exp(-2)",
+    "auto"
+  ],
+  "6.2": [
+    "随机变量的线性组合",
+    "独立随机变量的线性组合中，均值按系数相加，方差按系数的平方加权相加。要求方差有限。",
+    "For independent variables with finite variances, combine means using the coefficients and variances using squared coefficients.",
+    "Var(aX+bY)=a²Var(X)+b²Var(Y)",
+    "Var(X)=4, Var(Y)=9 ⇒ Var(2X−Y)=4×4+9=25",
+    "5.4",
+    "2^2*4+(-1)^2*9",
+    "auto"
+  ],
+  "6.3": [
+    "连续随机变量",
+    "概率密度非负且总积分为 1。区间概率为密度在该区间的积分，单点概率为零。",
+    "A density is nonnegative and integrates to one. Integrate over an interval for probability. Each single point has probability zero.",
+    "P(a≤X≤b)=∫ₐᵇ f(x)dx, a≤b",
+    "f(x)=2x (0≤x≤1), 0 elsewhere / 其余为零 ⇒ P(X≤1/2)=(1/2)²=1/4",
+    "1.8",
+    "(1/2)^2",
+    "auto"
+  ],
+  "6.4": [
+    "抽样与估计",
+    "从有限方差总体独立同分布抽取 n 个观测。样本均值无偏估计总体均值，其标准误随样本量增大而减小（σ>0）。",
+    "Take n independent observations from the same population with finite variance. The sample mean is unbiased for μ. For σ>0 its standard error decreases with n.",
+    "E(X̄)=μ, SE(X̄)=σ/√n",
+    "σ=12, n=36 ⇒ SE(X̄)=12/6=2",
+    "6.2",
+    "12/sqrt(36)",
+    "auto"
+  ],
+  "6.5": [
+    "假设检验",
+    "根据备择假设预先选定尾部。p 值是在原假设下得到至少如此极端结果的概率。未拒绝原假设不能证明它为真。",
+    "Choose tails from the alternative in advance. The p-value measures the probability under the null of outcomes at least as extreme. Failure to reject does not prove the null.",
+    "p≤α ⇒ 拒绝 / reject H₀",
+    "H₀: θ=0.5, H₁: θ>0.5, X∼B(5,θ), x=5 ⇒ p=1/32<0.05 ⇒ 拒绝 / reject H₀",
+    "6.4",
+    "(1/2)^5",
+    "auto"
+  ]
+}

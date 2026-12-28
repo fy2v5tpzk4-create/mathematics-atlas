@@ -1,0 +1,37 @@
+Mathematics Atlas 0.3.0-rc.1
+Third-party attribution index / 第三方声明索引
+
+Retain THIRD_PARTY.txt and licenses/ together with this index and LICENSE.
+This source ZIP does not contain installed npm packages or the built HTML.
+The full notices for runtime components used by the local build appear in
+THIRD_PARTY.txt. See docs/RIGHTS.md for redistribution considerations.
+
+Runtime input             Version      Upstream terms
+@babel/runtime            7.29.20      MIT
+complex.js                2.4.2        MIT
+decimal.js                10.6.0       MIT
+escape-latex              1.2.0        MIT
+fflate                    0.8.3        MIT
+fraction.js               5.2.1        MIT
+javascript-natural-sort   0.7.1        MIT (source header)
+jstat                     1.9.6        MIT (LICENSE)
+lucide                    0.545.0      ISC, Feather portions MIT
+mathjs                    15.3.0       Apache-2.0 with NOTICE
+  lruQueue.js                          ISC
+  CSparse port                         LGPL-2.1-or-later
+seedrandom                3.0.5        MIT, including separate Alea notice
+tiny-emitter              2.1.0        MIT
+typed-function            4.2.1        MIT
+
+The current fflate notice is included in THIRD_PARTY.txt. The prior
+0.8.2 release carried Copyright (c) 2023 Arjun Barrett under the same
+MIT permission and warranty terms. That release is no longer used.
+
+esbuild 0.25.12 and its platform-specific tool are build dependencies.
+See licenses/esbuild-MIT.txt. Python libraries, browsers, Node, npm,
+GitHub Actions and system tools are separately obtained and not bundled.
+Exact npm versions, registry locations and integrity values are recorded
+in package-lock.json. Python test versions are in tests/requirements.txt.
+
+项目原创代码采用 MIT。上述依赖遵循各自条款，保留 THIRD_PARTY.txt
+内完整声明。源码包不包含已安装依赖和构建后的单页应用。

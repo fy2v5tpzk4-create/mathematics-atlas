@@ -1,0 +1,134 @@
+.tr-root {
+  padding: 16px;
+  min-width: 0;
+}
+.tr-panel {
+  min-width: 0;
+}
+.tr-panel summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.tr-tools {
+  padding-bottom: 16px;
+  justify-content: center;
+}
+.tr-page {
+  max-width: 810px;
+  margin: auto;
+  min-height: calc(100vh - 260px);
+}
+.tr-root .tr-title {
+  border: 0;
+  font-size: clamp(19px, 2vw, 28px);
+  font-weight: 650;
+  background: transparent;
+  padding: 10px;
+}
+.tr-page [data-te='info'] {
+  padding: 0 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tr-block {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  line-height: 1.7;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  margin: 6px 0;
+  cursor: pointer;
+  overflow-x: auto;
+}
+.tr-block:hover {
+  background: var(--bg);
+}
+.tr-block.tr-selected {
+  background: var(--soft);
+  border-color: var(--accent);
+}
+.tr-block img,
+.tr-block svg {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+  display: block;
+  margin: 8px auto;
+  border-radius: 8px;
+}
+.tr-block svg circle {
+  cursor: grab;
+  touch-action: none;
+}
+.tr-block table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.tr-block td {
+  border: 1px solid var(--line);
+  padding: 6px;
+}
+.tr-block aside {
+  margin-top: 10px;
+  color: var(--accent);
+}
+.tr-formula {
+  font:
+    italic 22px/1.7 Georgia,
+    serif;
+  text-align: center;
+}
+.tr-pair,
+.tr-three {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px;
+}
+.tr-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tr-panel .tr-field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.tr-panel :is(select, input, textarea) {
+  min-width: 0;
+  max-width: 100%;
+}
+.tr-panel .tr-symbols {
+  gap: 4px;
+}
+.tr-symbols button {
+  padding: 4px;
+  min-width: 30px;
+}
+.tr-panel .tr-list {
+  display: grid;
+  gap: 6px;
+  max-height: 228px;
+  overflow: auto;
+}
+.tr-list button {
+  display: block;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  min-width: 0;
+}
+.tr-list small {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--accent);
+}
+@media (max-width: 720px) {
+  .tr-root {
+    padding: 8px;
+  }
+  .tr-block {
+    padding: 10px;
+  }
+}

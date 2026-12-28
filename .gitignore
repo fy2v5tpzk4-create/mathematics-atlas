@@ -1,0 +1,16 @@
+node_modules
+dist
+*.log
+*.zip
+*.bundle
+.env*
+*.pem
+*.key
+*.docx
+*.pdf
+*-teacher.html
+/Mathematics-Atlas.html
+/*.json
+!/package.json
+!/package-lock.json
+__pycache__

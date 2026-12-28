@@ -1,0 +1,792 @@
+{
+  "C1.13": [
+    "百分比变化",
+    "以原量为基数，增加时用一加变化率，减少时用一减变化率作为乘数。",
+    "Apply a rate to the initial amount. Add the rate to one for a rise or subtract it from one for a reduction.",
+    "B = A(1 ± p/100), p ≥ 0",
+    "80 × (1 − 15/100) = 68",
+    "C1.4",
+    "80*(1-15/100)",
+    "auto"
+  ],
+  "C2.4": [
+    "指数法则二",
+    "幂的乘方将指数相乘。底数非零时，整数指数可为零或负数。",
+    "For a power of a power, multiply integer exponents. A nonzero base allows zero and negative exponents.",
+    "(aᵐ)ⁿ = aᵐⁿ, a ≠ 0",
+    "(x³)² = x⁶, x = 2 ⇒ 64",
+    "C1.7",
+    "(2^3)^2",
+    "auto"
+  ],
+  "C2.6": [
+    "不等式",
+    "严格不等号的端点画空心圆，包含等号的端点画实心圆。",
+    "On a number line mark excluded endpoints with an open circle and included endpoints with a filled circle.",
+    "a ≤ x < b ⇔ x ∈ [a,b)",
+    "−2 ≤ x < 2, x ∈ ℤ ⇒ x ∈ {−2,−1,0,1}",
+    "C1.5",
+    "2-(-2)",
+    "auto"
+  ],
+  "C2.11": [
+    "曲线草图",
+    "先标出图像与坐标轴的交点。二次函数图像若有两个不同的根，对称轴平分两个根之间的距离。",
+    "Mark intercepts first. For a quadratic with distinct real roots the symmetry axis lies halfway between them.",
+    "x = (x₁ + x₂)/2",
+    "y = (x − 1)(x − 5) ⇒ y = 0 ⇒ x = 1, 5",
+    "C2.10",
+    "(x-1)*(x-5)=0",
+    "solve"
+  ],
+  "C4.7": [
+    "圆的角度性质",
+    "直径所对的圆周角是直角。切线与切点半径垂直。",
+    "An angle subtended by a diameter at the circumference is right. A tangent is perpendicular to the radius at contact.",
+    "AB = 2r ⇒ ∠ACB = 90° (A,B,C ∈ ⊙O)",
+    "∠CAB = 37° ⇒ ∠ABC = 90° − 37° = 53°",
+    "C4.6",
+    "90-37",
+    "auto"
+  ],
+  "C8.3": [
+    "复合事件",
+    "放回后再独立随机抽取，概率不变。树状图上同一路径的概率相乘，互斥路径的概率相加。",
+    "For independent random draws with replacement the probabilities stay unchanged. Multiply along a path and add disjoint paths.",
+    "P(A ∩ B) = P(A)P(B)  (独立 / independent)",
+    "P(A) = 2/5 ⇒ P(AA) = (2/5)² = 4/25",
+    "C8.1",
+    "(2/5)^2",
+    "auto"
+  ],
+  "C9.3": [
+    "平均数与极差",
+    "均值为总和除以个数。中位数取排序后的中间位置，偶数个数值取中间两数平均。众数出现次数最多。",
+    "Mean is total divided by count. For sorted data the median is the centre or average of the two central values. A mode is a most frequent value.",
+    "x̄ = Σx/n, R = max − min, n ≥ 1",
+    "2, 3, 3, 8 ⇒ x̄ = 4, R = 6",
+    "C9.1",
+    "(2+3+3+8)/4",
+    "auto"
+  ],
+  "E1.1": [
+    "数的分类",
+    "有理数可写成两整数之比，分母非零。大于一且恰有两个正因数的整数是质数。",
+    "A rational number is an integer ratio with nonzero denominator. A prime has exactly two positive divisors.",
+    "q = a/b, a,b ∈ ℤ, b ≠ 0",
+    "84 = 2² × 3 × 7, 84/7 = 12",
+    "",
+    "2^2*3*7",
+    "auto"
+  ],
+  "E1.2": [
+    "集合",
+    "交集取共有元素，并集取所有元素。计算有限并集的元素个数要扣除重复部分。",
+    "Intersection keeps shared elements. Count a finite union by subtracting the overlap once.",
+    "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+    "A = {1,3}, B = {3,4,5} ⇒ n(A ∪ B) = 2 + 3 − 1 = 4",
+    "E1.1",
+    "2+3-1",
+    "auto"
+  ],
+  "E1.3": [
+    "幂与根",
+    "非负实数的平方根符号表示非负根。解平方方程时要检查两个符号。",
+    "The radical denotes the nonnegative square root. When solving a square equation consider both signs.",
+    "√(x²) = |x|",
+    "√((−7)²) = 7, x² = 49 ⇒ x = ±7",
+    "E1.1",
+    "sqrt((-7)^2)",
+    "auto"
+  ],
+  "E1.4": [
+    "分数、小数与百分数",
+    "分子除以非零分母得到小数。百分数表示每一百份中的份数。",
+    "Divide by a nonzero denominator to obtain a decimal. A percentage gives parts per hundred.",
+    "a/b = (100a/b)%",
+    "7/20 = 0.35 = 35%",
+    "E1.1",
+    "100*7/20",
+    "auto"
+  ],
+  "E1.5": [
+    "数的排序",
+    "可将分数通分后比较。分母都为正时，交叉相乘保留不等号方向。",
+    "Use a common denominator. Cross multiplication preserves order when both denominators are positive.",
+    "a/b < c/d ⇔ ad < bc  (b,d > 0)",
+    "4 × 8 < 5 × 7 ⇒ 4/7 < 5/8",
+    "E1.4",
+    "5/8-4/7",
+    "auto"
+  ],
+  "E1.6": [
+    "四则运算",
+    "先括号和幂，再同级从左到右进行乘除，最后加减。除数不能为零。",
+    "Evaluate brackets and powers first. Multiply and divide left to right, then add and subtract. Never divide by zero.",
+    "(a + b)c = ac + bc",
+    "18 ÷ 3 × (5 − 2) = 6 × 3 = 18",
+    "E1.1",
+    "18/3*(5-2)",
+    "auto"
+  ],
+  "E1.7": [
+    "指数法则一",
+    "同底数幂相乘时指数相加。非零数的负整数次幂等于相应正次幂的倒数。",
+    "Add exponents when multiplying powers of the same base. Negative integer exponents require a nonzero base.",
+    "aᵐaⁿ = aᵐ⁺ⁿ, a⁻ⁿ = 1/aⁿ  (a ≠ 0)",
+    "2⁵ × 2⁻³ = 2² = 4",
+    "E1.3",
+    "2^5*2^(-3)",
+    "auto"
+  ],
+  "E1.8": [
+    "标准式",
+    "非零数可写成系数乘以十的整数次幂，系数绝对值在一到十之间，包含一。",
+    "Write a nonzero number as a coefficient times an integer power of ten. The absolute coefficient must be at least one and less than ten.",
+    "a × 10ⁿ, 1 ≤ |a| < 10",
+    "0.00072 = 7.2 × 10⁻⁴",
+    "E1.7",
+    "7.2*10^(-4)",
+    "auto"
+  ],
+  "E1.9": [
+    "估算",
+    "先把数取成便于心算的近似值，再检查结果量级。小数点后的前导零不算有效数字。",
+    "Round inputs to convenient values to estimate the order of magnitude. Leading zeros are not significant figures.",
+    "xy/z ≈ x′y′/z′, z,z′ ≠ 0",
+    "19.8 × 4.93 ÷ 2.02 ≈ 20 × 5 ÷ 2 = 50",
+    "E1.6",
+    "19.8*4.93/2.02",
+    "auto"
+  ],
+  "E1.10": [
+    "精度界限",
+    "按最接近的正步长 h 舍入，恰在中点时取较大值。原值下界可取，上界不可取。",
+    "For rounding to the nearest step h > 0 with ties rounded upward, the original value includes the lower boundary only.",
+    "r − h/2 ≤ x < r + h/2",
+    "r = 3.7, h = 0.1 ⇒ 3.65 ≤ x < 3.75",
+    "E1.9",
+    "3.7-0.1/2",
+    "auto"
+  ],
+  "E1.11": [
+    "比与比例分配",
+    "比的各项先化成同一单位。按正数比拆分总量时，先算一份是多少。",
+    "Convert like quantities to the same units. For a positive ratio, divide the total by the number of parts.",
+    "A : B = m : n ⇒ A = (A + B)m/(m+n)",
+    "84 × 3/(3+4) = 36, 84 − 36 = 48",
+    "E1.6",
+    "84*3/(3+4)",
+    "auto"
+  ],
+  "E1.12": [
+    "率",
+    "平均速率为总路程除以总时间。计算前统一时间单位，并计入途中停留。",
+    "Average speed is total distance divided by positive elapsed time. Use consistent units and include stops.",
+    "v = d/t, t > 0",
+    "72 km ÷ 1.5 h = 48 km/h",
+    "E1.11",
+    "72/1.5",
+    "auto"
+  ],
+  "E1.13": [
+    "百分比变化",
+    "百分比变化以正的原量为基数。已知结果时，用结果除以非零变化因子还原。",
+    "Use the positive starting value as the base. Reverse the change by dividing by its nonzero multiplier.",
+    "B = A(1 + p/100)",
+    "p = −15, B = 68 ⇒ A = 68/0.85 = 80",
+    "E1.4",
+    "68/0.85",
+    "auto"
+  ],
+  "E1.14": [
+    "计算器使用",
+    "复杂分式的分子、分母分别加括号。计算中保留精度，在最后一步取近似。",
+    "Bracket a multi-term numerator and denominator separately. Keep full precision until the final rounding.",
+    "(a+b)/(c−d), c ≠ d",
+    "(13 + 8) ÷ (9 − 4) = 21/5 = 4.2",
+    "E1.6",
+    "(13+8)/(9-4)",
+    "auto"
+  ],
+  "E1.15": [
+    "时间",
+    "小时、分钟、秒采用六十进制换算。跨午夜时将结束时刻加上相应天数。",
+    "Hours and minutes use factors of sixty. Account for the date change when an interval crosses midnight.",
+    "1 h = 60 min = 3600 s",
+    "23:45 → 01:10 (+1 d) ⇒ 15 + 70 = 85 min",
+    "E1.6",
+    "24*60+70-(23*60+45)",
+    "auto"
+  ],
+  "E1.16": [
+    "货币",
+    "若每单位甲币兑换 r 单位乙币，兑换时乘以 r，逆向兑换则除以 r。需先确认手续费。",
+    "Given r units of currency B per unit of A, multiply by r to convert A to B before fees. Divide to reverse the conversion.",
+    "B = rA, r > 0",
+    "1 USD = 0.8 GBP ⇒ 35 USD = 28 GBP",
+    "E1.12",
+    "35*0.8",
+    "auto"
+  ],
+  "E1.17": [
+    "指数增长与衰减",
+    "每期按相同百分比改变时，连续乘同一因子。衰减时因子介于零和一之间。",
+    "For a fixed proportional change per period, multiply repeatedly by a constant factor. Decay has 0 < r < 1.",
+    "Aₙ = A₀rⁿ, n = 0,1,2,…",
+    "200 × (1 − 0.1)³ = 145.8",
+    "E1.13",
+    "200*(1-0.1)^3",
+    "auto"
+  ],
+  "E1.18": [
+    "根式",
+    "对非负实数可拆开乘积的平方根，再提出完全平方因子。分母有理化时不能乘除以零。",
+    "For nonnegative factors, split the square root of a product and extract any perfect square. Use nonzero factors to rationalise.",
+    "√(ab) = √a √b  (a,b ≥ 0)",
+    "√72 = √(36 × 2) = 6√2",
+    "E1.3",
+    "sqrt(72)",
+    "auto"
+  ],
+  "E2.1": [
+    "代数入门",
+    "字母可代表数。代入负数时使用括号，保留幂的作用范围。",
+    "A letter can represent a number. Use brackets around a negative substitution to preserve the scope of powers.",
+    "f(x) = ax² + b",
+    "f(x) = 3x² − 4 ⇒ f(−2) = 3(−2)² − 4 = 8",
+    "E1.6",
+    "3*(-2)^2-4",
+    "auto"
+  ],
+  "E2.2": [
+    "代数式变形",
+    "运用分配律展开或提取公因式。只有字母及指数完全相同的项才能直接合并系数。",
+    "Distribute to expand or reverse the process to factor. Combine coefficients only for like terms.",
+    "ab + ac = a(b + c)",
+    "6x² + 9x = 3x(2x + 3)",
+    "E2.1",
+    "6*x^2+9*x",
+    "factor"
+  ],
+  "E2.3": [
+    "代数分式",
+    "先排除原分母为零的值。约去公因式不会恢复这些被排除的值。",
+    "Exclude zeros of the original denominator. Cancelling a common factor does not restore excluded inputs.",
+    "(ab)/(ac) = b/c  (a,c ≠ 0)",
+    "(x² − 9)/(x − 3) = x + 3, x ≠ 3",
+    "E2.2",
+    "(5^2-9)/(5-3)",
+    "auto"
+  ],
+  "E2.4": [
+    "指数法则二",
+    "幂的乘方将指数相乘。正底数的分数指数可以转写为根式。",
+    "Multiply exponents for a power of a power. A fractional exponent of a positive base represents a root.",
+    "(aᵐ)ⁿ = aᵐⁿ, a^(1/2) = √a  (a > 0)",
+    "(x³)² = x⁶, x = 2 ⇒ 64",
+    "E1.7",
+    "(2^3)^2",
+    "auto"
+  ],
+  "E2.5": [
+    "方程",
+    "解是使等式成立的值。两边进行相同可逆运算保持解集，并用原式验算。",
+    "A solution makes the equation true. Reversible operations on both sides preserve all solutions. Check by substitution.",
+    "ax + b = c ⇒ x = (c − b)/a  (a ≠ 0)",
+    "4x − 3 = 17 ⇒ 4x = 20 ⇒ x = 5",
+    "E2.2",
+    "4*x-3=17",
+    "solve"
+  ],
+  "E2.6": [
+    "不等式",
+    "两边乘或除以负数时反转不等号。数轴上空心点表示端点不包含在解集中。",
+    "Reverse the inequality when multiplying or dividing by a negative number. An open endpoint is excluded.",
+    "a < b, c < 0 ⇒ ac > bc",
+    "−3x < 12 ⇒ x > −4",
+    "E2.5",
+    "-3*x<12",
+    "solve"
+  ],
+  "E2.7": [
+    "数列",
+    "等差数列的相邻项之差固定。从第一项起，到第 n 项经过 n−1 步。",
+    "An arithmetic sequence has a constant difference. Reaching term n from the first term takes n − 1 steps.",
+    "uₙ = u₁ + (n − 1)d, n ≥ 1",
+    "5, 8, 11, … ⇒ u₁₀ = 5 + 9 × 3 = 32",
+    "E2.1",
+    "5+9*3",
+    "auto"
+  ],
+  "E2.8": [
+    "正反比例",
+    "正比例中比值固定，反比例中乘积固定。先用给出的数对确定常数。",
+    "Direct proportion keeps a fixed ratio at nonzero inputs. Inverse proportion keeps a fixed product. Find k using a known pair.",
+    "y = kx  |  y = k/x (x ≠ 0)",
+    "xy = 4 × 9 = 36, x = 6 ⇒ y = 6",
+    "E1.11",
+    "4*9/6",
+    "auto"
+  ],
+  "E2.9": [
+    "实际情境图像",
+    "路程对时间图像的割线斜率是平均速率。速率对时间图像下的面积表示路程。",
+    "A secant gradient on a distance–time graph gives average speed. Area under a speed–time graph gives distance.",
+    "v̄ = Δs/Δt, Δt > 0",
+    "(95 − 35) km ÷ (4 − 2) h = 30 km/h",
+    "E1.12",
+    "(95-35)/(4-2)",
+    "auto"
+  ],
+  "E2.10": [
+    "函数图像",
+    "把有效输入与对应输出画为坐标点。两条图像交点的横坐标使两个函数取值相等。",
+    "Plot input–output pairs in the domain. Intersection abscissae are solutions of the equality of the two outputs.",
+    "y = f(x), y = g(x) ⇒ f(x) = g(x)",
+    "x² = x + 2 ⇒ (x − 2)(x + 1) = 0 ⇒ x = −1, 2",
+    "E3.1",
+    "x^2=x+2",
+    "solve"
+  ],
+  "E2.11": [
+    "曲线草图",
+    "先标根、截距、对称轴或渐近线。二次函数配方后可读出顶点，倒数型函数在分母为零处不连线。",
+    "Mark roots, intercepts, symmetry or asymptotes. Complete the square to locate a quadratic vertex. Break a reciprocal curve at a pole.",
+    "y = a(x − h)² + k, a ≠ 0 ⇒ V = (h,k)",
+    "x² − 6x + 5 = (x − 3)² − 4 ⇒ V = (3,−4)",
+    "E2.10",
+    "x^2-6*x+5=0",
+    "solve"
+  ],
+  "E2.12": [
+    "微分",
+    "导数给出切线斜率。驻点处导数为零，斜率由负变正表示极小值。常数的导数为零。",
+    "A derivative gives tangent gradient. At a stationary point it vanishes. A change from negative to positive gradient indicates a minimum. Constants differentiate to zero.",
+    "d(axⁿ)/dx = anxⁿ⁻¹, n = 1,2,…",
+    "y = 2x² − 8x ⇒ y′ = 4x − 8, y″ = 4 > 0. y′ = 0 ⇔ x = 2 (min)",
+    "E2.11",
+    "2*x^2-8*x",
+    "diff"
+  ],
+  "E2.13": [
+    "函数",
+    "函数给定义域中的每个输入唯一输出。复合时内层结果必须属于外层定义域。反函数要求一一对应到值域。",
+    "A function assigns one output to each input. In composition the inner result must lie in the outer domain. An inverse on the range requires injectivity.",
+    "fg(x) = f(g(x))",
+    "f(x) = 2x, g(x) = x + 3 ⇒ fg(4) = 2 × 7 = 14",
+    "E2.1",
+    "2*(4+3)",
+    "auto"
+  ],
+  "E3.1": [
+    "坐标",
+    "从原点按横、纵顺序定位。向左和向下的位移分别记为负值。",
+    "Locate points from the origin, horizontally then vertically. Left and downward steps are negative.",
+    "P = (x,y)",
+    "(−3,2) + (5,−1) = (2,1)",
+    "E1.6",
+    "[-3,2]+[5,-1]",
+    "auto"
+  ],
+  "E3.2": [
+    "绘制直线",
+    "两个不同的点唯一确定一条直线。选择两个不同的横坐标计算纵坐标，竖直线则固定横坐标。",
+    "Two distinct points determine a line. For a nonvertical line, choose two different inputs and calculate the outputs.",
+    "y = mx + c",
+    "y = 2x − 1 ⇒ (0,−1), (3,5)",
+    "E3.1",
+    "2*3-1",
+    "auto"
+  ],
+  "E3.3": [
+    "直线斜率",
+    "在非竖直线上，用纵坐标之差除以同方向的横坐标之差。",
+    "Gradient is vertical change divided by horizontal change. Keep the points in the same order.",
+    "m = (y₂ − y₁)/(x₂ − x₁), x₂ ≠ x₁",
+    "(1,5), (4,−1) ⇒ m = −6/3 = −2",
+    "E3.2",
+    "(-1-5)/(4-1)",
+    "auto"
+  ],
+  "E3.4": [
+    "长度与中点",
+    "等比例直角坐标系中，距离用勾股定理，中点取各坐标的平均值。",
+    "In Cartesian coordinates use Pythagoras for distance and average each coordinate for the midpoint.",
+    "d = √(Δx² + Δy²), M = ((x₁+x₂)/2,(y₁+y₂)/2)",
+    "(1,2), (4,6) ⇒ d = 5, M = (2.5,4)",
+    "E3.1",
+    "sqrt((4-1)^2+(6-2)^2)",
+    "auto"
+  ],
+  "E3.5": [
+    "直线方程",
+    "已知斜率和一点，用坐标差写出直线。竖直线的方程为固定横坐标。",
+    "A finite gradient and one point give the point–slope equation. A vertical line has constant x.",
+    "y − y₁ = m(x − x₁)",
+    "(3,4), m = 2 ⇒ y − 4 = 2(x − 3) ⇒ y = 2x − 2",
+    "E3.3",
+    "4-2*3",
+    "auto"
+  ],
+  "E3.6": [
+    "平行线",
+    "不同的非竖直直线平行当且仅当斜率相等。两条不同竖直线也平行。",
+    "Distinct nonvertical lines are parallel exactly when they share a gradient. Distinct vertical lines are parallel too.",
+    "m₁ = m₂, c₁ ≠ c₂",
+    "y = 3x + 1 ∥ y = 3x − 7",
+    "E3.5",
+    "(3*2+1)-(3*2-7)",
+    "auto"
+  ],
+  "E3.7": [
+    "垂直线",
+    "两条斜率均存在的垂线斜率互为负倒数。水平线与竖直线互相垂直。",
+    "Perpendicular lines of finite gradient have negative reciprocal gradients. Horizontal and vertical lines are perpendicular.",
+    "m₁m₂ = −1",
+    "m₁ = 3/5 ⇒ m₂ = −5/3",
+    "E3.5",
+    "-1/(3/5)",
+    "auto"
+  ],
+  "E4.1": [
+    "几何术语",
+    "半径连接圆心与圆上一点。弦连接圆上两点，过圆心的弦是直径。",
+    "A radius joins the centre to a point on a circle. A chord joins two points on it. A diameter is a chord through the centre.",
+    "d = 2r",
+    "r = 4.5 cm ⇒ d = 9 cm",
+    "E1.6",
+    "2*4.5",
+    "auto"
+  ],
+  "E4.2": [
+    "几何作图",
+    "用已知三边作三角形时，先画一边，另两边为半径从端点作弧。任意两边和必须大于第三边。",
+    "For a triangle from three sides, draw one side and intersect arcs from its endpoints using the remaining lengths. The triangle inequalities must be strict.",
+    "|a − b| < c < a + b",
+    "a = 5, b = 7 ⇒ 2 < c < 12",
+    "E4.1",
+    "7+5",
+    "auto"
+  ],
+  "E4.3": [
+    "比例图",
+    "按比例尺换算前先统一单位。方位角从正北顺时针量取，用三位数字表示。",
+    "Use matching units for a scale drawing. Measure three-figure bearings clockwise from north.",
+    "1 : n ⇒ L = nℓ",
+    "1 : 25000 ⇒ 4 cm × 25000 = 100000 cm = 1 km",
+    "E1.11",
+    "4*25000",
+    "auto"
+  ],
+  "E4.4": [
+    "相似形",
+    "对应角相等、对应长度成比例的图形相似。相似比为正时，各对应长度乘同一倍数。",
+    "Similar shapes have equal corresponding angles and proportional lengths. Use the same positive scale factor for all matching lengths.",
+    "L₂/L₁ = k",
+    "3 → 9 ⇒ k = 3, 5 → 15",
+    "E1.11",
+    "5*9/3",
+    "auto"
+  ],
+  "E4.5": [
+    "对称性",
+    "绕中心旋转一周时与自身重合的次数是旋转对称阶数。有限阶数对应最小正旋转角。",
+    "Rotational order counts matches in a full turn. For finite order, the smallest positive matching angle determines the order.",
+    "n = 360°/θ",
+    "θ = 120° ⇒ n = 3",
+    "E4.1",
+    "360/120",
+    "auto"
+  ],
+  "E4.6": [
+    "角",
+    "简单多边形可分成若干三角形。正多边形各内角相等，可将内角和平均分配。",
+    "Triangulate a simple polygon to sum its interior angles. Divide equally for a regular polygon.",
+    "Σθ = (n − 2)180°, n ≥ 3",
+    "n = 8 ⇒ Σθ = 1080°, 1080°/8 = 135°",
+    "E4.1",
+    "(8-2)*180/8",
+    "auto"
+  ],
+  "E4.7": [
+    "圆定理一",
+    "同一条弧所对的圆心角是圆周角的两倍。圆内接四边形的对角互补。",
+    "For the same intercepted arc, the central angle is twice the inscribed angle. Opposite angles of a cyclic quadrilateral are supplementary.",
+    "θ₀ = 2θ, ∠A + ∠C = 180°",
+    "θ = 47° ⇒ θ₀ = 94°",
+    "E4.6",
+    "2*47",
+    "auto"
+  ],
+  "E4.8": [
+    "圆定理二",
+    "从圆外同一点引出的两条切线段等长。每条切线与切点的半径垂直。",
+    "Tangent segments from one exterior point have equal lengths. Each radius is perpendicular to its tangent at contact.",
+    "PA = PB = √(OP² − r²), OP > r",
+    "OP = 13, r = 5 ⇒ PA = PB = 12",
+    "E6.1",
+    "sqrt(13^2-5^2)",
+    "auto"
+  ],
+  "E5.1": [
+    "计量单位",
+    "长度单位换算因子在面积单位中平方，在体积单位中立方。",
+    "Square a length conversion factor for area units and cube it for volume units.",
+    "1 m² = 10⁴ cm², 1 m³ = 10⁶ cm³",
+    "0.4 m² = 0.4 × 100² cm² = 4000 cm²",
+    "E1.7",
+    "0.4*100^2",
+    "auto"
+  ],
+  "E5.2": [
+    "面积与周长",
+    "周长计边界长度，面积计内部大小。三角形的高必须与所选底边垂直。",
+    "Perimeter measures the boundary. Area measures the interior. Use perpendicular height with the chosen triangular base.",
+    "A = bh/2",
+    "b = 7 cm, h = 6 cm ⇒ A = 21 cm²",
+    "E5.1",
+    "7*6/2",
+    "auto"
+  ],
+  "E5.3": [
+    "圆、弧与扇形",
+    "按圆心角占整周的比例求弧长和扇形面积。扇形周长还要计入两条半径。",
+    "Use the fraction of a full turn to find arc length and sector area. For a proper sector, include two radii in the perimeter.",
+    "ℓ = 2πrθ/360°, A = πr²θ/360°, 0° < θ < 360°",
+    "θ = 60°, r = 6 ⇒ ℓ = 2π, A = 6π",
+    "E5.2",
+    "pi*6^2*60/360",
+    "auto"
+  ],
+  "E5.4": [
+    "表面积与体积",
+    "直棱柱有全等的平行端面。体积等于底面积乘垂直高度，侧面积为底面周长乘高。",
+    "A right prism has congruent parallel ends. Multiply the base area by perpendicular height for volume, and base perimeter by height for lateral area.",
+    "V = Ah, S = 2A + Ph",
+    "A = 12, P = 14, h = 5 ⇒ V = 60, S = 94",
+    "E5.2",
+    "2*12+14*5",
+    "auto"
+  ],
+  "E5.5": [
+    "组合图形",
+    "将图形拆成内部不重叠的部分再求和。挖去一部分时面积相减，周长需重新计算。",
+    "Sum areas of parts with disjoint interiors. Subtract removed areas and recalculate the exposed boundary.",
+    "A = A₁ − A₂  (R₂ ⊆ R₁)",
+    "8 × 5 − 3 × 2 = 34 cm²",
+    "E5.2",
+    "8*5-3*2",
+    "auto"
+  ],
+  "E6.1": [
+    "勾股定理",
+    "直角三角形两直角边的平方和等于斜边平方。斜边在直角对面。",
+    "In a right triangle, the squared legs sum to the square of the hypotenuse, opposite the right angle.",
+    "a² + b² = c²",
+    "c = √(8² + 15²) = 17",
+    "E1.3",
+    "sqrt(8^2+15^2)",
+    "auto"
+  ],
+  "E6.2": [
+    "直角三角形",
+    "以所选锐角为准区分对边和邻直角边。斜边总是最长边。",
+    "Use the chosen acute angle to identify opposite and adjacent legs. The hypotenuse is always longest.",
+    "sin θ = O/H, cos θ = A/H, tan θ = O/A",
+    "θ = 30°, H = 14 ⇒ O = 14 sin 30° = 7",
+    "E6.1",
+    "14*sin(pi/6)",
+    "auto"
+  ],
+  "E6.3": [
+    "精确三角函数值",
+    "平分等边三角形可得特殊直角三角形。用边长比保留根式以获得精确值。",
+    "Bisect an equilateral triangle to get a special right triangle. Keep radicals for exact ratios.",
+    "sin 30° = 1/2, cos 30° = √3/2, tan 45° = 1",
+    "sin 60° + cos 30° = √3",
+    "E6.2",
+    "sqrt(3)/2+sqrt(3)/2",
+    "auto"
+  ],
+  "E6.4": [
+    "三角函数",
+    "正弦和余弦每隔 360° 重复。解方程时利用对称性，在指定区间内列出所有解。",
+    "Sine and cosine repeat every 360°. Use symmetry to list every solution in the requested interval.",
+    "sin(180° − θ) = sin θ",
+    "0° ≤ θ ≤ 360°, sin θ = 1/2 ⇒ θ = 30°, 150°",
+    "E6.3",
+    "sin(150*pi/180)",
+    "auto"
+  ],
+  "E6.5": [
+    "一般三角形",
+    "已知两边及其夹角可用余弦定理求对边。使用正弦定理求角时须检查补角。",
+    "Use the cosine rule with two sides and the included angle. For sine-rule angles, check the supplementary possibility.",
+    "c² = a² + b² − 2ab cos C",
+    "a = 5, b = 8, C = 60° ⇒ c = √49 = 7",
+    "E6.2",
+    "sqrt(5^2+8^2-2*5*8*cos(pi/3))",
+    "auto"
+  ],
+  "E6.6": [
+    "立体勾股与三角",
+    "先求底面对角线，再用它与垂直高度组成直角三角形。直线与平面的夹角可由直线和它的正投影求得。",
+    "Find the base diagonal of a cuboid first. Use it with the perpendicular height to form a second right triangle.",
+    "d = √(a² + b² + c²)",
+    "a = 3, b = 4, c = 12 ⇒ d = √(25 + 144) = 13",
+    "E6.2",
+    "sqrt(3^2+4^2+12^2)",
+    "auto"
+  ],
+  "E7.1": [
+    "图形变换",
+    "平移对所有点应用同一位移，保持长度和方向。旋转需给出中心、角度和方向。",
+    "Translation applies the same displacement to every point. Rotation needs a centre, angle and direction.",
+    "(x,y) ↦ (x+a,y+b)",
+    "(4,−2) + (−7,3) = (−3,1)",
+    "E3.1",
+    "[4,-2]+[-7,3]",
+    "auto"
+  ],
+  "E7.2": [
+    "二维向量",
+    "位移向量为终点坐标减起点坐标。相加时将对应分量相加。",
+    "For displacement subtract start coordinates from end coordinates. Add vectors componentwise.",
+    "AB⃗ = (x_B − x_A, y_B − y_A)",
+    "A = (−1,4), B = (3,2) ⇒ AB⃗ = (4,−2)",
+    "E7.1",
+    "[3,2]-[-1,4]",
+    "auto"
+  ],
+  "E7.3": [
+    "向量的模",
+    "向量的模是非负长度，它与起点位置无关。零向量长度为零。",
+    "Magnitude is a nonnegative length, independent of starting position. The zero vector has length zero.",
+    "|(x,y)| = √(x² + y²)",
+    "|(−5,12)| = √169 = 13",
+    "E7.2",
+    "sqrt((-5)^2+12^2)",
+    "auto"
+  ],
+  "E7.4": [
+    "向量几何",
+    "从同一起点出发的两个非零向量若成比例，则起点和两个终点共线。",
+    "Nonzero proportional vectors from the same origin place both endpoints on a line through that origin.",
+    "OB⃗ = k OA⃗ ⇒ O,A,B collinear / 共线",
+    "(6,−9) = 3(2,−3)",
+    "E7.2",
+    "3*[2,-3]",
+    "auto"
+  ],
+  "E8.1": [
+    "概率入门",
+    "当有限样本空间的结果等可能时，用有利结果数除以总结果数。",
+    "For a finite nonempty set of equally likely outcomes, divide favourable count by total count.",
+    "P(A) = n(A)/n(Ω)",
+    "Ω = {1,2,3,4,5,6}, A = {2,4,6} ⇒ P(A) = 3/6 = 1/2",
+    "E1.2",
+    "3/6",
+    "auto"
+  ],
+  "E8.2": [
+    "相对频率与期望频数",
+    "相对频率由实际次数计算。每次概率均为 p 时，n 次的期望频数是 np，实际频数会波动。",
+    "Relative frequency uses observed counts. With probability p per trial the expected count is np. Actual counts may vary.",
+    "fᵣ = f/n, E(F) = np, n > 0",
+    "n = 60, p = 1/6, f = 12 ⇒ E(F) = 10, fᵣ = 0.2",
+    "E8.1",
+    "60/6",
+    "auto"
+  ],
+  "E8.3": [
+    "复合事件",
+    "独立事件同时发生的概率等于概率的乘积。互斥事件至少发生一个的概率等于概率之和。",
+    "Multiply probabilities for the intersection of independent events. Add probabilities for the union of disjoint events.",
+    "P(A ∩ B) = P(A)P(B)  (独立 / independent)",
+    "1/2 × 1/6 = 1/12",
+    "E8.1",
+    "1/2*1/6",
+    "auto"
+  ],
+  "E8.4": [
+    "条件概率",
+    "在树状图或表格中选出满足条件的组。组内结果等可能且该组非空时，数出其中符合目标的结果所占比例。正式记号可在进阶路线选学。",
+    "Select the eligible group on the tree or in a table. With equally likely outcomes in a nonempty group, count the fraction meeting the target. Formal notation is optional in the learning path.",
+    "目标数 ÷ 组内总数 / favourable outcomes ÷ eligible outcomes",
+    "2 ÷ 5 = 2/5 = 0.4",
+    "E8.3",
+    "2/5",
+    "auto"
+  ],
+  "E9.1": [
+    "统计数据分类",
+    "类别数据描述属性。定量数据可分为离散计数和连续测量。分类互斥且完备时频数之和等于总数。",
+    "Categorical data describe attributes. Numerical data include discrete counts and continuous measurements. Disjoint exhaustive classes count each item once.",
+    "n = Σf",
+    "f = (4,6,7) ⇒ n = 17",
+    "E1.1",
+    "4+6+7",
+    "auto"
+  ],
+  "E9.2": [
+    "数据解读",
+    "比较样本量不同的组时可用相对频率。还要检查取样方式及图轴是否截断。",
+    "Compare unequal groups by proportions. Check sampling methods and whether graph axes are truncated.",
+    "p̂ = f/n, n > 0",
+    "18/30 = 60% > 22/40 = 55%",
+    "E9.1",
+    "18/30-22/40",
+    "auto"
+  ],
+  "E9.3": [
+    "平均数与离散程度",
+    "频数表中按频数加权求均值。对分组数据用组中值只能估算。四分位距反映中间一半数据的跨度。",
+    "Weight values by frequency. Class midpoints give an estimate for grouped data. Interquartile range measures the central spread.",
+    "x̄ = Σfx/Σf, Σf > 0, IQR = Q₃ − Q₁",
+    "x = (2,5), f = (3,2) ⇒ x̄ = (6 + 10)/5 = 3.2",
+    "E9.1",
+    "(2*3+5*2)/(3+2)",
+    "auto"
+  ],
+  "E9.4": [
+    "统计图表",
+    "饼图的扇形角与所在类别频数成正比。各类别应互斥且覆盖全部数据。",
+    "Pie chart angles are proportional to frequencies. Categories should be disjoint and exhaustive.",
+    "θ = 360° f/n, n > 0",
+    "f = 15, n = 60 ⇒ θ = 90°",
+    "E9.1",
+    "360*15/60",
+    "auto"
+  ],
+  "E9.5": [
+    "散点图",
+    "成对数据画为点。用拟合直线在观测范围内估值，相关性本身不能证明因果。",
+    "Plot paired observations as points. Estimate within the observed range using a line of best fit. Correlation alone cannot establish causation.",
+    "ŷ = mx + c",
+    "ŷ = 1.5x + 2, x = 6 ⇒ ŷ = 11",
+    "E3.5",
+    "1.5*6+2",
+    "auto"
+  ],
+  "E9.6": [
+    "累积频数图",
+    "在每组上边界处标出累积频数。读出总频数四分之一、二分之一、四分之三处的横坐标来估计四分位数。",
+    "Plot cumulative totals at upper class boundaries. Estimate quartiles by reading across from one, two and three quarters of the total.",
+    "Fⱼ = f₁ + … + fⱼ",
+    "f = (6,11,8) ⇒ F = (6,17,25)",
+    "E9.3",
+    "6+11+8",
+    "auto"
+  ],
+  "E9.7": [
+    "直方图",
+    "当组距不等时用频数密度表示柱高，使每个矩形面积代表该组频数。",
+    "Use frequency density as height for unequal class widths. Each rectangle’s area represents frequency.",
+    "D = f/w, w > 0",
+    "10 ≤ x < 15, f = 20 ⇒ D = 20/(15 − 10) = 4",
+    "E9.1",
+    "20/(15-10)",
+    "auto"
+  ]
+}

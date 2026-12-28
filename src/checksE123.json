@@ -1,0 +1,344 @@
+{
+  "E1.1": [
+    "两台灯每隔 36 秒、54 秒各闪一次。现在同时闪亮，至少再过多少秒又同时闪亮？",
+    "Two lamps flash every 36 s and 54 s respectively. They flash together now. How many seconds elapse before the next simultaneous flash?",
+    108,
+    1,
+    "36 = 2² × 3², 54 = 2 × 3³ ⇒ LCM = 2² × 3³ = 108",
+    "",
+    "36*54/gcd(36,54)"
+  ],
+  "E1.2": [
+    "全集有 90 个元素，n(A) = 47，n(B) = 38，有 17 个元素不属于 A 也不属于 B。求 n(A ∩ B)。",
+    "A universal set has 90 elements. Given n(A) = 47, n(B) = 38 and 17 elements in neither set, find n(A ∩ B).",
+    12,
+    1,
+    "n(A ∪ B) = 90−17 = 73 ⇒ n(A ∩ B) = 47+38−73 = 12",
+    "",
+    "47+38-(90-17)"
+  ],
+  "E1.3": [
+    "求正数 x，使 x⁴ = 625/16。",
+    "Find the positive value of x such that x⁴ = 625/16.",
+    5,
+    2,
+    "x² = √(625/16) = 25/4 ⇒ x = √(25/4) = 5/2",
+    "",
+    "sqrt(sqrt(625/16))"
+  ],
+  "E1.4": [
+    "小数 0.2777… 中只有 7 无限循环。将它写成最简分数。",
+    "Write 0.2777… as a fraction in lowest terms. Only the digit 7 repeats.",
+    5,
+    18,
+    "100x−10x = 27.777…−2.777… = 25 ⇒ x = 25/90 = 5/18",
+    "",
+    "2/10+7/90"
+  ],
+  "E1.5": [
+    "把 0.68、67%、2/3、7/10 和 0.675 从小到大排列，求正中间的数。",
+    "Order 0.68, 67%, 2/3, 7/10 and 0.675 from least to greatest. Give the middle value.",
+    27,
+    40,
+    "2/3 < 0.67 < 0.675 < 0.68 < 0.7 ⇒ 0.675 = 27/40",
+    "",
+    "max(min(0.68,67/100,2/3),min(0.68,67/100,7/10),min(0.68,67/100,0.675),min(0.68,2/3,7/10),min(0.68,2/3,0.675),min(0.68,7/10,0.675),min(67/100,2/3,7/10),min(67/100,2/3,0.675),min(67/100,7/10,0.675),min(2/3,7/10,0.675))"
+  ],
+  "E1.6": [
+    "计算 (5/6 − 7/4) ÷ (−11/8) + 1/5。",
+    "Evaluate (5/6 − 7/4) ÷ (−11/8) + 1/5.",
+    13,
+    15,
+    "(−11/12) × (−8/11) + 1/5 = 2/3 + 1/5 = 13/15",
+    "",
+    "(5/6-7/4)/(-11/8)+1/5"
+  ],
+  "E1.7": [
+    "求 81^(−3/4) × 9² 的精确值。",
+    "Find the exact value of 81^(−3/4) × 9².",
+    3,
+    1,
+    "81 = 3⁴ ⇒ 3⁻³ × 3⁴ = 3¹ = 3",
+    "",
+    "81^(-3/4)*9^2"
+  ],
+  "E1.8": [
+    "把 (7.2 × 10⁻⁵) ÷ (3 × 10³) 写成 A × 10ⁿ，其中 1 ≤ A < 10，n 为整数。求 A。",
+    "Write (7.2 × 10⁻⁵) ÷ (3 × 10³) as A × 10ⁿ where 1 ≤ A < 10 and n is an integer. Find A.",
+    12,
+    5,
+    "(7.2/3) × 10⁻⁵⁻³ = 2.4 × 10⁻⁸ ⇒ A = 2.4",
+    "",
+    "(7.2*10^(-5))/(3*10^3)*10^8"
+  ],
+  "E1.9": [
+    "先把每个数取到一位有效数字，再估算 39.7 × 0.083 ÷ 0.0192。",
+    "Round each number to one significant figure first, then estimate 39.7 × 0.083 ÷ 0.0192.",
+    160,
+    1,
+    "39.7 ≈ 40, 0.083 ≈ 0.08, 0.0192 ≈ 0.02 ⇒ 40 × 0.08/0.02 = 160",
+    "",
+    "40*0.08/0.02"
+  ],
+  "E1.10": [
+    "长方形两边分别为 8.3 cm 和 4.6 cm，均精确到最近的 0.1 cm。求面积的上界，单位 cm²。",
+    "A rectangle measures 8.3 cm by 4.6 cm, each to the nearest 0.1 cm. Find the upper bound for its area in cm².",
+    15531,
+    400,
+    "l < 8.35, w < 4.65 ⇒ A < 8.35 × 4.65 = 38.8275 cm²",
+    "",
+    "(8.3+0.05)*(4.6+0.05)"
+  ],
+  "E1.11": [
+    "A:B = 4:7，B:C = 3:5，且 A+B+C = 204。求 C。",
+    "A:B = 4:7 and B:C = 3:5. Given A+B+C = 204, find C.",
+    105,
+    1,
+    "A:B:C = 12:21:35 ⇒ C = 204 × 35/68 = 105",
+    "",
+    "204*35/(12+21+35)"
+  ],
+  "E1.12": [
+    "汽车去程以 48 km/h 行驶 72 km，回程以 36 km/h 沿原路返回，途中没有停留。求全程平均速率，单位 km/h。",
+    "A car travels 72 km at 48 km/h and returns along the same route at 36 km/h without stopping. Find its average speed in km/h for the entire trip.",
+    288,
+    7,
+    "t = 72/48 + 72/36 = 7/2 h ⇒ 144/(7/2) = 288/7 km/h",
+    "",
+    "(72+72)/(72/48+72/36)"
+  ],
+  "E1.13": [
+    "一件外套先降价 20%，再对折后价加收 5% 的税。最终付款 126 元。求原价，单位元。",
+    "A coat is discounted by 20%. Tax of 5% is added to the discounted price. The final cost is 126 yuan. Find the original price in yuan.",
+    150,
+    1,
+    "0.80 × 1.05 × P = 126 ⇒ P = 126/0.84 = 150",
+    "",
+    "126/(0.8*1.05)"
+  ],
+  "E1.14": [
+    "一包能装 24 粒种子。把 1265 粒种子全部装好至少需要多少包？",
+    "A packet holds up to 24 seeds. What is the smallest number of packets needed for 1265 seeds?",
+    53,
+    1,
+    "52 × 24 = 1248 < 1265 ≤ 1272 = 53 × 24 ⇒ 53",
+    "",
+    "ceil(1265/24)"
+  ],
+  "E1.15": [
+    "乙地时间比甲地快 5 小时 30 分。飞机于甲地时间 21:45 起飞，次日乙地时间 09:10 降落。求飞行分钟数。",
+    "City B is 5 h 30 min ahead of city A. A flight departs at 21:45 in A and arrives at 09:10 in B on the next calendar day. Find the flight time in minutes.",
+    355,
+    1,
+    "09:10 − 05:30 = 03:40 (A) ⇒ 2 × 60 + 15 + 3 × 60 + 40 = 355 min",
+    "",
+    "24*60+9*60+10-(5*60+30)-(21*60+45)"
+  ],
+  "E1.16": [
+    "将 420 欧元兑换为美元。先扣除 5 欧元手续费，再按 1 欧元兑 1.12 美元兑换。可得多少美元？",
+    "Convert 420 euros to US dollars. A fee of 5 euros is deducted first. The rate is 1.12 US dollars per euro. How many US dollars are received?",
+    2324,
+    5,
+    "420−5 = 415 EUR ⇒ 415 × 1.12 = 464.80 USD",
+    "",
+    "(420-5)*1.12"
+  ],
+  "E1.17": [
+    "培养物中细胞数每小时增长 25%，经过 3 小时后恰有 1500 个。最初有多少个？",
+    "The number of cells in a culture increases by 25% each hour. After 3 hours there are exactly 1500 cells. How many were there initially?",
+    768,
+    1,
+    "N × 1.25³ = 1500 ⇒ N = 1500 × (4/5)³ = 768",
+    "",
+    "1500/(1+25/100)^3"
+  ],
+  "E1.18": [
+    "将 12/(√7 − √3) 写成 a√7 + b√3，其中 a、b 为有理数。求 a+b。",
+    "Write 12/(√7 − √3) as a√7 + b√3 with rational a and b. Find a+b.",
+    6,
+    1,
+    "12(√7+√3)/(7−3) = 3√7+3√3 ⇒ a+b = 3+3 = 6",
+    "",
+    "2*12/(7-3)"
+  ],
+  "E2.1": [
+    "已知 p = −3，q = 5。求 (2p² − q)/(p − q)。",
+    "For p = −3 and q = 5, evaluate (2p² − q)/(p − q).",
+    -13,
+    8,
+    "[2(−3)²−5]/(−3−5) = (18−5)/(−8) = −13/8",
+    "",
+    "(2*(-3)^2-5)/(-3-5)"
+  ],
+  "E2.2": [
+    "将 2x² − 12x + 7 配方为 2(x − h)² + k。求 k。",
+    "Complete the square to write 2x² − 12x + 7 as 2(x − h)² + k. Find k.",
+    -11,
+    1,
+    "2(x²−6x+9) + 7−18 = 2(x−3)²−11 ⇒ k = −11",
+    "",
+    "7-2*(12/4)^2"
+  ],
+  "E2.3": [
+    "若对所有 x ≠ 2, −2 都有 3/(x−2) − 5/(x+2) = (ax+b)/(x²−4)，求 b。",
+    "For all x other than 2 and −2, 3/(x−2) − 5/(x+2) = (ax+b)/(x²−4). Find b.",
+    16,
+    1,
+    "3(x+2)−5(x−2) = −2x+16 ⇒ b = 16",
+    "",
+    "3*2-5*(-2)"
+  ],
+  "E2.4": [
+    "若对所有 x > 0 都有 (x⁻³)² × √x = xⁿ，求 n。",
+    "For all x > 0, (x⁻³)² × √x = xⁿ. Find n.",
+    -11,
+    2,
+    "n = (−3) × 2 + 1/2 = −11/2",
+    "",
+    "(-3)*2+1/2"
+  ],
+  "E2.5": [
+    "曲线 y = x²−3x 与直线 y = x+5 有两个交点。求这两个交点中较大的横坐标。",
+    "The curves y = x²−3x and y = x+5 meet twice. Find the larger x-coordinate.",
+    5,
+    1,
+    "x²−4x−5 = 0 ⇒ (x−5)(x+1) = 0 ⇒ x ∈ {−1,5}",
+    "",
+    "(4+sqrt(4^2+4*5))/2"
+  ],
+  "E2.6": [
+    "求满足 −8 < 7 − 3x ≤ 19 的整数 x 的个数。",
+    "How many integers x satisfy −8 < 7 − 3x ≤ 19?",
+    9,
+    1,
+    "−15 < −3x ≤ 12 ⇒ −4 ≤ x < 5 ⇒ 4−(−4)+1 = 9",
+    "",
+    "(7+8)/3-(7-19)/3"
+  ],
+  "E2.7": [
+    "某二次数列从第 1 项起依次为 4，11，22，37，56。求第 15 项。",
+    "The first five terms of a quadratic sequence are 4, 11, 22, 37, 56. Find its 15th term.",
+    466,
+    1,
+    "Δ²u = 4 ⇒ uₙ = 2n²+bn+c. u₁ = 4, u₂ = 11 ⇒ b = c = 1 ⇒ u₁₅ = 450+15+1 = 466",
+    "",
+    "4+14*7+4*14*13/2"
+  ],
+  "E2.8": [
+    "y 与 √x 成反比。x = 9 时 y = 14。求 x = 49 时的 y。",
+    "The variable y is inversely proportional to √x. When x = 9, y = 14. Find y when x = 49.",
+    6,
+    1,
+    "y√x = 14√9 = 42 ⇒ y = 42/√49 = 6",
+    "",
+    "14*sqrt(9)/sqrt(49)"
+  ],
+  "E2.9": [
+    "速率时间图依次以线段连接 (0,0)、(5,12)、(14,12)、(18,0)。横轴单位 s，纵轴单位 m/s。求总路程，单位 m。",
+    "A speed–time graph joins (0,0), (5,12), (14,12) and (18,0) by straight segments in order. Time is in s and speed in m/s. Find the total distance in m.",
+    162,
+    1,
+    "½ × 5 × 12 + (14−5) × 12 + ½ × 4 × 12 = 30+108+24 = 162 m",
+    "",
+    "(18+14-5)*12/2"
+  ],
+  "E2.10": [
+    "曲线 y = 18/x 与直线 y = 3x−3 在第一象限相交。求交点的纵坐标。",
+    "The graphs y = 18/x and y = 3x−3 intersect in the first quadrant. Find the y-coordinate there.",
+    6,
+    1,
+    "18 = 3x²−3x ⇒ (x−3)(x+2) = 0. x > 0 ⇒ x = 3 ⇒ y = 18/3 = 6",
+    "",
+    "18/((1+sqrt(1+4*6))/2)"
+  ],
+  "E2.11": [
+    "草图上，抛物线 y = (x+4)(x−6) 的对称轴为 x = c。求 c。",
+    "On a sketch of y = (x+4)(x−6), the axis of symmetry is x = c. Find c.",
+    1,
+    1,
+    "y = 0 ⇒ x = −4, 6 ⇒ c = (−4+6)/2 = 1",
+    "",
+    "(-4+6)/2"
+  ],
+  "E2.12": [
+    "曲线 y = x³ − 6x² + 4 有一个局部极小点。求该点的纵坐标。",
+    "The curve y = x³ − 6x² + 4 has a local minimum. Find its y-coordinate.",
+    -28,
+    1,
+    "y′ = 3x(x−4), y″ = 6x−12. y″(4) = 12 > 0 ⇒ y(4) = 64−96+4 = −28",
+    "",
+    "(12/3)^3-6*(12/3)^2+4"
+  ],
+  "E2.13": [
+    "实函数 f(x) = 5x−2，g(x) = x²+1。求 f⁻¹(g(4))。",
+    "For real functions f(x) = 5x−2 and g(x) = x²+1, find f⁻¹(g(4)).",
+    19,
+    5,
+    "g(4) = 17, f⁻¹(x) = (x+2)/5 ⇒ f⁻¹(17) = 19/5",
+    "",
+    "(4^2+1+2)/5"
+  ],
+  "E3.1": [
+    "点 P 的坐标为 (−7,4)。从 P 向右 11 个单位、向下 9 个单位到达 Q。求 Q 的两个坐标之积。",
+    "From P(−7,4), move 11 units right and 9 units down to Q. Find the product of the two coordinates of Q.",
+    -20,
+    1,
+    "Q = (−7+11,4−9) = (4,−5) ⇒ 4 × (−5) = −20",
+    "",
+    "(-7+11)*(4-9)"
+  ],
+  "E3.2": [
+    "画直线 4x + 3y = 18 时，取横坐标为 −3 的点。该点的纵坐标是多少？",
+    "To draw the line 4x + 3y = 18, plot the point with x-coordinate −3. What is its y-coordinate?",
+    10,
+    1,
+    "4(−3)+3y = 18 ⇒ 3y = 30 ⇒ y = 10",
+    "",
+    "(18-4*(-3))/3"
+  ],
+  "E3.3": [
+    "过 (−4,11) 和 (6,b) 的直线斜率为 −3/5。求 b。",
+    "The line through (−4,11) and (6,b) has gradient −3/5. Find b.",
+    5,
+    1,
+    "(b−11)/(6+4) = −3/5 ⇒ b = 11−6 = 5",
+    "",
+    "11-(6+4)*3/5"
+  ],
+  "E3.4": [
+    "线段 AB 的中点为 M(−2,5)，A 为 (−7,−7)。求 AB 的长度。",
+    "M(−2,5) is the midpoint of AB and A is (−7,−7). Find the length of AB.",
+    26,
+    1,
+    "AM = √(5²+12²) = 13 ⇒ AB = 2AM = 26",
+    "",
+    "2*sqrt((-2+7)^2+(5+7)^2)"
+  ],
+  "E3.5": [
+    "直线经过 (−2,8) 和 (4,−1)。其方程为 y = mx+c。求 c。",
+    "A line passes through (−2,8) and (4,−1). Its equation is y = mx+c. Find c.",
+    5,
+    1,
+    "m = (−1−8)/(4+2) = −3/2 ⇒ c = 8−(−3/2)(−2) = 5",
+    "",
+    "8-((-1-8)/(4+2))*(-2)"
+  ],
+  "E3.6": [
+    "直线 L 平行于 3x − 2y = 7，且经过 (6,4)。求 L 与 x 轴交点的横坐标。",
+    "Line L is parallel to 3x − 2y = 7 and passes through (6,4). Find the x-coordinate where L crosses the x-axis.",
+    10,
+    3,
+    "L: 3x−2y = 3×6−2×4 = 10. y = 0 ⇒ x = 10/3",
+    "",
+    "(3*6-2*4)/3"
+  ],
+  "E3.7": [
+    "直线经过 (3,−5)，且垂直于 2x+5y = 4。求它与 y 轴交点的纵坐标。",
+    "A line passes through (3,−5) and is perpendicular to 2x+5y = 4. Find its y-intercept.",
+    -25,
+    2,
+    "m₁ = −2/5 ⇒ m₂ = 5/2 ⇒ c = −5−(5/2)×3 = −25/2",
+    "",
+    "-5-3*(-1/(-2/5))"
+  ]
+}

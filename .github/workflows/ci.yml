@@ -1,0 +1,75 @@
+name: Atlas checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24.22.3
+          package-manager-cache: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check source manifest and scan all Git history
+        run: |
+          sha256sum --quiet -c SHA256SUMS
+          python scripts/scan.py
+      - name: Install and audit npm dependencies
+        run: |
+          npm ci --no-audit --no-fund
+          npm audit --audit-level=low
+      - name: Build twice and verify notices and licences
+        run: |
+          npm run build
+          sha256sum dist/* > "$RUNNER_TEMP/hashes.txt"
+          npm run build
+          sha256sum -c "$RUNNER_TEMP/hashes.txt"
+          python scripts/licenses.py
+      - name: Unit and mathematical property tests
+        run: npm test
+      - name: Recreate the curriculum and paper manifests
+        run: node scripts/coverage.js && git diff --exit-code -- docs
+      - name: Install and audit Python test dependencies
+        run: |
+          python -m venv "$RUNNER_TEMP/tests"
+          python -m venv "$RUNNER_TEMP/audit"
+          "$RUNNER_TEMP/audit/bin/python" -m pip install pip-audit==2.10.1
+          source "$RUNNER_TEMP/tests/bin/activate"
+          python -m pip install -r tests/requirements.txt
+          python -m pip check
+          python -m pip freeze > "$RUNNER_TEMP/installed.txt"
+          "$RUNNER_TEMP/audit/bin/pip-audit" --strict --disable-pip --no-deps -r "$RUNNER_TEMP/installed.txt"
+          echo "$RUNNER_TEMP/tests/bin" >> "$GITHUB_PATH"
+      - name: Independent numerical and symbolic references, grading and performance
+        run: |
+          python tests/reference.py
+          python tests/step_reference.py
+          python tests/stats-reference.py
+          python tests/bank_reference.py
+          node tests/performance.js
+      - name: Install Chromium and Firefox
+        run: python -m playwright install --with-deps chromium firefox
+      - name: Offline and browser regressions
+        run: |
+          python tests/offline.py
+          python tests/learn-ui.py
+          python tests/stats-ui.py
+          python tests/teacher-ui.py
+          python tests/graph-geo-ui.py
+          python tests/advanced-ui.py
+          python tests/paths-ui.py
+      - name: Verify source archive and rescan after build
+        run: |
+          python scripts/package.py
+          python scripts/scan.py dist/packages/*.zip
+          git diff --exit-code
+          cd dist/packages && sha256sum -c SHA256SUMS.txt
